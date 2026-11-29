@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="format-detection" content="telephone=no">
-<meta name="description" content="TEDxYouth@NIA 2027: an independently organized TED event in Qatar on 28 March 2027. Ideas worth spreading.">
+<meta name="description" content="TEDxYouth@NIA 2027: an independently organized TED event at Newton International Academy, Lusail, Qatar on 28 March 2027. Ideas worth spreading.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -14,11 +14,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TEDxYouth@NIA">
 <meta property="og:title" content="TEDxYouth@NIA | 28 March 2027">
-<meta property="og:description" content="An independently organized TED event in Qatar on 28 March 2027. Ideas worth spreading.">
+<meta property="og:description" content="An independently organized TED event at Newton International Academy, Lusail, Qatar on 28 March 2027. Ideas worth spreading.">
 <meta property="og:url" content="https://rm-science-website.github.io/Tedx-Preview-/">
-<meta property="og:image" content="https://rm-science-website.github.io/Tedx-Preview-/og-image-v2.png">
+<meta property="og:image" content="https://rm-science-website.github.io/Tedx-Preview-/og-image-v3.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:height" content="1200">
 <meta property="og:image:alt" content="TEDxYouth@NIA, Sunday 28 March 2027, Qatar">
 <meta name="twitter:card" content="summary_large_image">
 <title>TEDxYouth@NIA 2027 | 28 March 2027</title>
@@ -34,7 +34,8 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--r);outline-offset:3px}
 #pr{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:var(--r);z-index:60}
 header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:12px;height:calc(68px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) max(5vw,env(safe-area-inset-right,0px)) 0 max(5vw,env(safe-area-inset-left,0px))}
-header::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1;background:rgba(0,0,0,.94);border-bottom:1px solid #222}
+header::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1;background:rgba(0,0,0,.94);border-bottom:1px solid #222;opacity:0;transition:opacity .3s}
+html.sc header::before,html.mo header::before{opacity:1}
 .logo{font-weight:900;font-size:clamp(16px,5.4vw,24px);white-space:nowrap;letter-spacing:-1px;text-decoration:none;margin-inline-end:auto}.logo b,.at{color:var(--r)}
 .at{font-style:normal;font-size:.8em;letter-spacing:0;margin:0 .06em;display:inline-block;vertical-align:.04em}
 nav{display:flex;gap:28px;margin-inline-end:10px}
@@ -58,8 +59,7 @@ nav{position:fixed;top:calc(68px + env(safe-area-inset-top,0px));right:0;bottom:
 nav.open{visibility:visible;opacity:1;clip-path:circle(150% at 50% 0);transition:clip-path .55s cubic-bezier(.7,0,.2,1),opacity .2s}
 nav a{font-size:clamp(40px,12vw,64px);font-weight:900;letter-spacing:-2px;line-height:1.1;opacity:0;transform:translateY(24px);transition:opacity .4s,transform .4s}
 nav.open a{opacity:1;transform:none}
-nav.open a:nth-child(2){transition-delay:.08s}nav.open a:nth-child(3){transition-delay:.16s}nav.open a:nth-child(4){transition-delay:.24s}
-.hero{justify-content:flex-end;padding-top:90px}}
+nav.open a:nth-child(2){transition-delay:.08s}nav.open a:nth-child(3){transition-delay:.16s}nav.open a:nth-child(4){transition-delay:.24s}}
 .pg{display:none}.pg.on{display:block}
 .s{background:#fff;color:#000}.k{background:#000;color:#fff}
 section,.hd{padding:100px 5vw}
@@ -71,6 +71,7 @@ h2{font-size:clamp(36px,6.5vw,78px);margin-bottom:24px}
 h1 em,h2 em{color:var(--r);font-style:normal}
 .hero h1 em{-webkit-text-stroke:.035em #fff;paint-order:stroke fill}
 [dir=rtl] h1,[dir=rtl] h2{letter-spacing:0;line-height:1.25}
+[dir=rtl] nav a,[dir=rtl] .c h3,[dir=rtl] .cb h3,[dir=rtl] .bd strong,[dir=rtl] .n{letter-spacing:0}
 .lead{font-size:clamp(18px,2.2vw,24px);max-width:760px;line-height:1.55}
 p+p{margin-top:16px}
 .s .m{color:#555}.k .m{color:#aaa}
@@ -87,6 +88,7 @@ p+p{margin-top:16px}
 .hero>*{position:relative;z-index:1}
 .hero>#gl{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0}
 .hero.gl .ring{display:none}
+.hero>.ring{position:absolute}
 .js .cd{display:grid}
 .hero .ey{color:#bbb;font-size:15px;margin-bottom:10px}
 h1{font-size:clamp(64px,17vw,230px);letter-spacing:-.065em;line-height:.86}
@@ -138,6 +140,16 @@ h1{font-size:clamp(64px,17vw,230px);letter-spacing:-.065em;line-height:.86}
 footer{background:#000;color:#ccc;padding:70px 5vw 40px;border-top:1px solid #222}
 footer .w{display:grid;gap:34px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 footer h3{color:#fff;margin-bottom:12px}
+footer input.bad{border-color:var(--r)}
+.map{overflow:hidden;color:#ddd}.map h3{color:#fff;font-size:22px;margin-bottom:0}.map.mf{padding:0;display:block;background:#111}.map iframe{display:block;width:100%;height:380px;border:0}
+.th{position:relative;overflow:hidden;text-align:center}
+.th::before,.th::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;background-repeat:no-repeat;animation:tws 4s ease-in-out infinite alternate;background-image:radial-gradient(2px 2px at 8% 22%,#fff,transparent),radial-gradient(1.5px 1.5px at 18% 68%,#fff,transparent),radial-gradient(2px 2px at 31% 40%,#fff,transparent),radial-gradient(1.5px 1.5px at 44% 82%,#fff,transparent),radial-gradient(2px 2px at 58% 16%,#fff,transparent),radial-gradient(1.5px 1.5px at 71% 58%,#fff,transparent),radial-gradient(2px 2px at 83% 30%,#fff,transparent),radial-gradient(1.5px 1.5px at 92% 76%,#fff,transparent)}
+.th::after{animation-duration:5.5s;animation-delay:-2s;background-image:radial-gradient(1.5px 1.5px at 13% 45%,#fff,transparent),radial-gradient(2px 2px at 26% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 38% 62%,#fff,transparent),radial-gradient(2px 2px at 52% 48%,#fff,transparent),radial-gradient(1.5px 1.5px at 66% 88%,#fff,transparent),radial-gradient(2px 2px at 77% 8%,#fff,transparent),radial-gradient(1.5px 1.5px at 88% 52%,#fff,transparent)}
+@keyframes tws{from{opacity:.2}to{opacity:1}}
+.sh{position:absolute;top:14%;left:-8%;width:130px;height:2px;background:linear-gradient(90deg,transparent,#fff);opacity:0;animation:shoot 7s 1.5s infinite}
+@keyframes shoot{0%{opacity:0;transform:rotate(18deg) translateX(0)}3%{opacity:1}13%,100%{opacity:0;transform:rotate(18deg) translateX(100vw)}}
+@media(max-width:860px){.th::after{display:none}}
+@media(prefers-reduced-motion:reduce){.th::before,.th::after,.sh{animation:none}}
 footer input{min-height:48px;padding:0 20px;border-radius:99px;border:1px solid #555;background:#111;color:#fff;font:inherit;width:100%;max-width:340px;margin-bottom:12px}
 footer li{list-style:none;padding:5px 0}footer ul{padding:0}footer a:hover{color:var(--r)}
 .dis{grid-column:1/-1;border-top:1px solid #333;padding-top:22px;font-size:14px;color:#aaa}
@@ -152,7 +164,23 @@ footer li{list-style:none;padding:5px 0}footer ul{padding:0}footer a:hover{color
 .cb h3{font-size:24px;letter-spacing:-.02em}.cb p{color:#aaa;margin:0 0 6px;font-size:15px}.cb .b{width:100%}
 @keyframes fi{from{opacity:0}}@keyframes sh{from{transform:translateY(40px) scale(.96);opacity:0}}
 @media(min-width:600px){.cal{align-items:center}}
-.wp{position:fixed;top:0;right:0;bottom:0;left:0;z-index:80;background:var(--r);color:#000;display:flex;align-items:center;justify-content:center;font-size:clamp(48px,16vw,180px);font-weight:900;letter-spacing:-.04em;transform:translateX(-101%);pointer-events:none;direction:ltr}
+.tw{position:fixed;left:50%;top:calc(80px + env(safe-area-inset-top,0px));z-index:80;padding:10px 24px;border-radius:99px;background:var(--r);color:#fff;font-weight:900;font-size:18px;opacity:0;pointer-events:none;transform:translateX(-50%)}
+.tw.on{animation:tw 1.3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes tw{0%{opacity:0;transform:translateX(-50%) translateY(-24px)}18%,72%{opacity:1;transform:translateX(-50%) translateY(0)}100%{opacity:0;transform:translateX(-50%) translateY(-12px)}}
+html.lg main,html.lg footer{animation:lgin .7s ease}
+@keyframes lgin{from{opacity:0}}
+/* whole-page flip: each visible block turns around the middle of the screen, with depth, shading, a glare sweep and stars behind */
+.fo{animation:fo .42s cubic-bezier(.6,0,.9,.55) both}
+@keyframes fo{to{transform:perspective(1200px) translateZ(-150px) rotateX(4deg) rotateY(calc(var(--d) * 90deg));filter:brightness(.35)}}
+.fi{animation:fi2 .8s cubic-bezier(.2,1.12,.3,1) both}
+@keyframes fi2{from{transform:perspective(1200px) translateZ(-150px) rotateX(-4deg) rotateY(calc(var(--d) * -90deg));filter:brightness(.35)}}
+.sk{position:fixed;top:0;right:0;bottom:0;left:0;z-index:-1;opacity:0;pointer-events:none;background-repeat:no-repeat;background-image:radial-gradient(2px 2px at 6% 14%,#fff,transparent),radial-gradient(1.5px 1.5px at 14% 62%,#fff,transparent),radial-gradient(3px 3px at 22% 32%,#fff,transparent),radial-gradient(2px 2px at 30% 84%,#fff,transparent),radial-gradient(1.5px 1.5px at 38% 8%,#fff,transparent),radial-gradient(2px 2px at 46% 48%,#fff,transparent),radial-gradient(3px 3px at 54% 76%,#fff,transparent),radial-gradient(1.5px 1.5px at 62% 24%,#fff,transparent),radial-gradient(2px 2px at 70% 92%,#fff,transparent),radial-gradient(3px 3px at 78% 40%,#fff,transparent),radial-gradient(1.5px 1.5px at 86% 68%,#fff,transparent),radial-gradient(2px 2px at 93% 18%,#fff,transparent),radial-gradient(3px 3px at 44% 28%,#E62B1E,transparent),radial-gradient(3px 3px at 74% 58%,#E62B1E,transparent),radial-gradient(2px 2px at 18% 90%,#E62B1E,transparent)}
+.sk.on{animation:skf 1s ease-out both}
+@keyframes skf{0%{opacity:0;transform:scale(.85)}25%,65%{opacity:1}100%{opacity:0;transform:scale(1.6)}}
+.fe{position:fixed;top:0;right:0;bottom:0;left:0;z-index:70;pointer-events:none;opacity:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.2) 50%,transparent 62%)}
+.fe.on{animation:ge .75s .4s ease-out both}
+@keyframes ge{0%{opacity:0;transform:translateX(calc(var(--d) * -70%))}25%,75%{opacity:1}100%{opacity:0;transform:translateX(calc(var(--d) * 70%))}}
+@media(prefers-reduced-motion:reduce){html.lg main,html.lg footer,.tw.on{animation:none}.tw{display:none}}
 .s .b.o{color:#000}
 .mbar{display:none}
 footer{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
@@ -168,6 +196,7 @@ body{padding-bottom:calc(50px + env(safe-area-inset-bottom,0px))}
 @media(max-width:560px){
 section,.hd{padding:64px 6vw}.hd{padding-top:116px}
 .hero h1{font-size:22vw}.hero{padding-left:6vw;padding-right:6vw}
+.cd{margin:16px 0 4px}.hero .tag{margin:14px 0 4px}.hero .row{margin-top:20px}
 .c{padding:24px}.sp{min-height:280px}.g{margin-top:28px}h2{margin-bottom:18px}
 .dl div{grid-template-columns:1fr;gap:4px;padding:16px 0}
 .row .b{flex:1 1 100%}
@@ -182,14 +211,17 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
 .bd>a:hover::before{transform:translateY(101%)}}
 @media(max-width:860px){.hero::before{width:130vw;height:130vw;margin:-65vw 0 0 -65vw}.sp::after,.hd::after{animation:none}}
 .hero.off::before,.hero.off .ring{animation-play-state:paused}
-@media(max-width:860px){.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:80%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.8) 28%,rgba(0,0,0,.55));pointer-events:none;z-index:0}}
+@media(max-width:860px){.hero{justify-content:flex-end;padding-top:calc(250px + env(safe-area-inset-top,0px));padding-bottom:44px}}
+@media(max-width:860px){.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.8) 28%,rgba(0,0,0,.55));pointer-events:none;z-index:0}}
 </style>
-<script>var h=document.documentElement;h.className='js';setTimeout(function(){h.classList.add('ld')},2500)</script>
+<script>var h=document.documentElement;h.className='js';setTimeout(function(){h.classList.add('ld')},2500);if(/debug/.test(location.search))addEventListener('error',function(e){var d=document.createElement('pre');d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;font:12px monospace;padding:6px;margin:0;max-height:40vh;overflow:auto';d.textContent=e.message+' @'+e.lineno;document.body.appendChild(d)})</script>
 <noscript><style>.pg{display:block}#mb,#lt,.jn{display:none}</style></noscript>
 </head>
 <body>
 <div id="pr"></div>
-<div class="wp" id="wp" aria-hidden="true"></div>
+<div class="tw" id="tw" aria-hidden="true"></div>
+<div class="fe" id="fe" aria-hidden="true"></div>
+<div class="sk" id="sk" aria-hidden="true"></div>
 <header>
   <a class="logo" href="#home" aria-label="TEDxYouth@NIA home">TED<b>x</b><span>Youth<i class="at">@</i>NIA</span></a>
   <nav id="nv">
@@ -208,7 +240,7 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
     <p class="ey fd" data-ar="x = حدث TED مستقل التنظيم">x = independently organized TED event</p>
     <h1><span class="ln"><span>TED<em>x</em></span></span><span class="ln"><span style="animation-delay:.14s;font-size:.52em;letter-spacing:-.02em">Youth<i class="at">@</i>NIA</span></span></h1>
     <p class="tag fd" data-ar="أفكار تستحق الانتشار، من قلب الخليج.">Ideas worth <em>spreading</em>, from the heart of the Gulf.</p>
-    <p class="fd" style="font-weight:800" data-ar="الأحد 28 مارس 2027 · قطر · المكان يُعلن قريبًا">Sunday 28 March 2027 · Qatar · Venue to be announced</p>
+    <p class="fd" style="font-weight:800" data-ar="الأحد 28 مارس 2027 · أكاديمية نيوتن الدولية، لوسيل، قطر">Sunday 28 March 2027 · NIA Lusail, Qatar</p>
     <div class="cd fd" role="timer" aria-label="Countdown to 28 March 2027">
       <div><strong id="d">00</strong><small data-ar="أيام">Days</small></div><div><strong id="h">00</strong><small data-ar="ساعات">Hours</small></div><div><strong id="m">00</strong><small data-ar="دقائق">Min</small></div><div><strong id="s">00</strong><small data-ar="ثوانٍ">Sec</small></div>
     </div>
@@ -216,9 +248,19 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
   </div>
   <div class="bd">
     <div><small data-ar="التاريخ">Date</small><strong data-ar="الأحد 28 مارس 2027">Sunday 28 March 2027</strong></div>
-    <div><small data-ar="الموقع">Location</small><strong data-ar="قطر · المكان يُعلن قريبًا">Qatar · venue to be announced</strong></div>
+    <div><small data-ar="الموقع">Location</small><strong data-ar="أكاديمية نيوتن الدولية، لوسيل">Newton International Academy, Lusail</strong></div>
     <a id="ics" href="#" role="button" aria-haspopup="dialog"><small data-ar="لا تفوّت الموعد">Don’t miss it</small><strong data-ar="أضف إلى التقويم ↓">Add to calendar ↓</strong></a>
   </div>
+
+  <section class="k th">
+    <i class="sh" aria-hidden="true"></i>
+    <div class="w">
+      <span class="eb rv" data-ar="موضوع هذا العام">This year’s theme</span>
+      <h2 class="rv" data-ar="الهبوط بين <em>النجوم</em>">Land Among the <em>Stars</em></h2>
+      <p class="lead m rv" style="--d:.1s;margin:0 auto" data-ar="أن تسعى إلى هدف واحد، فتكتشف شيئًا أعظم وأكثر معنى في الطريق.">Aiming for one goal but discovering something greater and more meaningful along the way.</p>
+      <p class="m rv" style="--d:.2s" data-ar="كل حديث هذا العام مبني حول هذه الفكرة.">Every talk this year is built around this idea.</p>
+    </div>
+  </section>
 
   <section class="s">
     <div class="w">
@@ -264,8 +306,8 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
       <h2 class="rv" data-ar="التاريخ والمكان">Date and <em>place</em></h2>
       <dl class="dl rv">
         <div><dt data-ar="التاريخ">Date</dt><dd data-ar="الأحد 28 مارس 2027">Sunday, 28 March 2027</dd></div>
-        <div><dt data-ar="الموقع">Location</dt><dd data-ar="قطر">Qatar</dd></div>
-        <div><dt data-ar="المكان">Venue</dt><dd data-ar="يُعلن قريبًا">To be announced. Details are on the Venue page as soon as they are confirmed.</dd></div>
+        <div><dt data-ar="الموقع">Location</dt><dd data-ar="لوسيل، قطر">Lusail, Qatar</dd></div>
+        <div><dt data-ar="المكان">Venue</dt><dd data-ar="أكاديمية نيوتن الدولية، لوسيل، قبالة محطة مترو مارينا سنترال.">Newton International Academy, Lusail, opposite Marina Central metro station.</dd></div>
       </dl>
       <div class="row"><a class="b" href="#venue" data-ar="تفاصيل المكان">Venue details</a></div>
     </div>
@@ -285,11 +327,11 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
   <div class="hd k"><div class="w"><span class="eb" data-ar="عن الحدث">About</span><h1 style="font-size:clamp(46px,10vw,130px)" data-ar="أفكار تستحق الانتشار">Ideas worth <em>spreading</em></h1><p class="lead m" style="margin-top:26px" data-ar="TEDxYouth@NIA مساحة محلية يلتقي فيها الفضول بالتجربة.">TEDxYouth@NIA is a local space where curiosity meets lived experience: one day, one stage, and a room full of people ready to listen.</p></div></div>
   <section class="s"><div class="w">
     <h2 class="rv" data-ar="عن TEDxYouth@NIA">About <em>TEDxYouth@NIA</em></h2>
-    <p class="lead rv">TEDxYouth@NIA 2027 takes place on Sunday, 28 March 2027, in Qatar. Our team of local volunteers is curating talks from people across our community whose work and stories deserve a wider audience.</p>
+    <p class="lead rv" data-ar="يُقام TEDxYouth@NIA 2027 يوم الأحد 28 مارس 2027 في أكاديمية نيوتن الدولية بلوسيل، قطر. يعمل فريقنا من المتطوعين المحليين على انتقاء أحاديث من أشخاص في مجتمعنا تستحق أعمالهم وقصصهم جمهورًا أوسع.">TEDxYouth@NIA 2027 takes place on Sunday, 28 March 2027, at Newton International Academy in Lusail, Qatar. Our team of local volunteers is curating talks from people across our community whose work and stories deserve a wider audience.</p>
     <div class="g">
-      <div class="c rv"><h3 data-ar="موضوعنا">Our theme</h3><p class="m" data-ar="يُعلن قريبًا">To be announced. The theme will shape every talk, and we will reveal it here.</p></div>
-      <div class="c rv" style="--d:.1s"><h3 data-ar="كيف يُبنى الحديث">How a talk is built</h3><p class="m">Each speaker works with our curation team to shape one clear idea, tested in rehearsal and delivered live in 18 minutes or less.</p></div>
-      <div class="c rv" style="--d:.2s"><h3 data-ar="من ينظّمنا">Who organizes this</h3><p class="m">A self-organized team of volunteers. We run this event independently, under license from TED.</p></div>
+      <div class="c rv"><h3 data-ar="موضوعنا">Our theme</h3><p class="m" data-ar="الهبوط بين النجوم: أن تسعى إلى هدف واحد، فتكتشف شيئًا أعظم وأكثر معنى في الطريق.">Land Among the Stars: aiming for one goal but discovering something greater and more meaningful along the way.</p></div>
+      <div class="c rv" style="--d:.1s"><h3 data-ar="كيف يُبنى الحديث">How a talk is built</h3><p class="m" data-ar="يعمل كل متحدث مع فريق الانتقاء لدينا لصياغة فكرة واحدة واضحة، تُجرَّب في البروفة وتُقدَّم مباشرة في 18 دقيقة أو أقل.">Each speaker works with our curation team to shape one clear idea, tested in rehearsal and delivered live in 18 minutes or less.</p></div>
+      <div class="c rv" style="--d:.2s"><h3 data-ar="من ينظّمنا">Who organizes this</h3><p class="m" data-ar="فريق متطوعين ينظّم نفسه بنفسه. نقيم هذا الحدث بشكل مستقل برخصة من TED.">A self-organized team of volunteers. We run this event independently, under license from TED.</p></div>
     </div>
   </div></section>
   <section class="k"><div class="w">
@@ -300,7 +342,7 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
   <section class="s"><div class="w">
     <h2 class="rv" data-ar="عن TED">About <em>TED</em></h2>
     <!-- TODO: before launch, replace this paragraph with TED's official "About TED" copy from https://www.ted.com/tedx/organizer-guide/design-and-promote-event#create-your-website -->
-    <p class="lead rv">TED is a nonprofit organization devoted to Ideas Worth Spreading. It began as a conference in California and has grown into a global community of curious people, sharing short, powerful talks for free at TED.com and supporting local, self-organized events through the TEDx program.</p>
+    <p class="lead rv" data-ar="TED منظمة غير ربحية مكرَّسة لنشر «أفكار تستحق الانتشار». بدأت كمؤتمر في كاليفورنيا ونمت لتصبح مجتمعًا عالميًا من الفضوليين، يشاركون أحاديث قصيرة ومؤثرة مجانًا على TED.com، ويدعمون الفعاليات المحلية مستقلة التنظيم عبر برنامج TEDx.">TED is a nonprofit organization devoted to Ideas Worth Spreading. It began as a conference in California and has grown into a global community of curious people, sharing short, powerful talks for free at TED.com and supporting local, self-organized events through the TEDx program.</p>
     <div class="row"><a class="b o" href="https://www.ted.com" target="_blank" rel="noopener">TED.com ↗</a></div>
   </div></section>
 </div>
@@ -314,22 +356,37 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
 
 <!-- VENUE -->
 <div class="pg" id="pg-venue">
-  <div class="hd k"><div class="w"><span class="eb" data-ar="المكان">Venue</span><h1 style="font-size:clamp(46px,10vw,130px)" data-ar="أين نلتقي">Where we <em>gather</em></h1><p class="lead m" style="margin-top:26px" data-ar="سنعلن عن المكان قريبًا.">TEDxYouth@NIA 2027 takes place in Qatar on Sunday, 28 March 2027.</p></div></div>
+  <div class="hd k"><div class="w"><span class="eb" data-ar="المكان">Venue</span><h1 style="font-size:clamp(36px,8.2vw,110px)" data-ar="أكاديمية نيوتن الدولية، <em>لوسيل</em>">Newton International Academy, <em>Lusail</em></h1><p class="lead m" style="margin-top:26px" data-ar="يُقام TEDxYouth@NIA 2027 يوم الأحد 28 مارس 2027 في لوسيل، قطر.">TEDxYouth@NIA 2027 takes place on Sunday, 28 March 2027, in Lusail, Qatar.</p></div></div>
   <section class="s"><div class="w">
     <h2 class="rv" data-ar="عن المكان">About the <em>venue</em></h2>
-    <!-- TODO: replace with the confirmed venue name, address, capacity and description -->
-    <p class="lead rv">We will announce the venue, its address and a full description here as soon as it is confirmed. TEDx events bring a small group together around one stage, so expect an intimate setting with clear sightlines, good sound and room to talk between sessions.</p>
+    <p class="lead rv" data-ar="أكاديمية نيوتن الدولية – لوسيل (NIA Lusail) مدرسة دولية بريطانية في قلب لوسيل، على مسافة قصيرة من اللؤلؤة. تقع قبالة محطة مترو مارينا سنترال، فيسهل الوصول إليها من مختلف أنحاء الدوحة.">Newton International Academy, Lusail (NIA Lusail) is a British international school in the heart of Lusail, just a short distance from The Pearl. It sits opposite Marina Central metro station, so it is easy to reach from across Doha.</p>
+    <p class="m rv" style="--d:.1s;max-width:760px" data-ar="افتُتحت الأكاديمية في أغسطس 2025، وتستضيف حدثنا. من مرافقها مكتبات جيدة التجهيز، ومسبح بالحجم الأولمبي، ومسرح، وموقف سيارات تحت الأرض.">The academy opened in August 2025 and hosts our event. Its facilities include well-resourced libraries, an Olympic-size swimming pool, a theatre and an underground car park.</p>
     <dl class="dl rv">
       <div><dt data-ar="التاريخ">Date</dt><dd data-ar="الأحد 28 مارس 2027">Sunday, 28 March 2027</dd></div>
-      <div><dt data-ar="الموقع">Location</dt><dd data-ar="قطر">Qatar</dd></div>
-      <div><dt data-ar="العنوان">Address</dt><dd data-ar="يُعلن قريبًا">To be announced</dd></div>
+      <div><dt data-ar="وقت البدء">Start time</dt><dd data-ar="يُعلن قريبًا">To be announced</dd></div>
+      <div><dt data-ar="المكان">Venue</dt><dd data-ar="أكاديمية نيوتن الدولية، لوسيل">Newton International Academy, Lusail</dd></div>
+      <div><dt data-ar="الموقع">Location</dt><dd data-ar="لوسيل، قطر">Lusail, Qatar</dd></div>
+      <div><dt data-ar="العنوان">Address</dt><dd data-ar="لوسيل، قبالة محطة مترو مارينا سنترال. سنضيف العنوان الكامل فور تأكيده.">Lusail, opposite Marina Central metro station. The full street address will be added once confirmed.</dd></div>
     </dl>
-    <div class="map rv"><div><div class="pin"></div><p data-ar="الخريطة قريبًا">Interactive map coming soon</p></div></div>
+    <div class="map rv" id="mapbox"><div><div class="pin"></div><h3 data-ar="أكاديمية نيوتن الدولية، لوسيل">Newton International Academy, Lusail</h3><p style="margin:6px 0 18px" data-ar="قبالة محطة مترو مارينا سنترال">Opposite Marina Central metro station</p><button class="b" id="mapbtn" type="button" data-ar="اعرض الخريطة التفاعلية">Show interactive map</button></div></div>
+    <div class="row rv"><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=Newton+International+Academy+Lusail+Qatar" target="_blank" rel="noopener" data-ar="افتح في خرائط Google">Open in Google Maps</a><a class="b o" href="https://maps.apple.com/?q=Newton%20International%20Academy%20Lusail%20Qatar" target="_blank" rel="noopener" data-ar="خرائط Apple">Apple Maps</a><a class="b o" href="https://waze.com/ul?q=Newton%20International%20Academy%20Lusail%20Qatar&amp;navigate=yes" target="_blank" rel="noopener">Waze</a></div>
+  </div></section>
+  <section class="k"><div class="w">
+    <h2 class="rv" data-ar="في <em>الحرم</em>">On <em>campus</em></h2>
     <div class="g">
-      <div class="c rv"><h3 data-ar="المترو">Metro</h3><p class="m">Nearest Doha Metro station and walking route, once the venue is confirmed.</p></div>
-      <div class="c rv" style="--d:.08s"><h3 data-ar="المواقف">Parking</h3><p class="m">Parking options and drop-off points for guests arriving by car.</p></div>
-      <div class="c rv" style="--d:.16s"><h3 data-ar="سهولة الوصول">Accessibility</h3><p class="m">Step-free access, seating and support for guests who need it.</p></div>
-      <div class="c rv" style="--d:.24s"><h3 data-ar="غرف الصلاة">Prayer rooms</h3><p class="m">Prayer space for guests, with its location shared before the event.</p></div>
+      <div class="c rv"><h3 data-ar="مسرح">Theatre</h3><p class="m" data-ar="في الأكاديمية مسرح خاص بها.">The academy has its own theatre.</p></div>
+      <div class="c rv" style="--d:.08s"><h3 data-ar="مكتبات">Libraries</h3><p class="m" data-ar="مكتبات جيدة التجهيز صُمّمت لإشعال شغف التعلّم.">Well-resourced libraries, designed to spark a passion for learning.</p></div>
+      <div class="c rv" style="--d:.16s"><h3 data-ar="مسبح أولمبي">Olympic-size pool</h3><p class="m" data-ar="مسبح بالحجم الأولمبي داخل الحرم.">An Olympic-size swimming pool on campus.</p></div>
+      <div class="c rv" style="--d:.24s"><h3 data-ar="موقف تحت الأرض">Underground car park</h3><p class="m" data-ar="موقف سيارات تحت الأرض صُمّم لنزول آمن وسهل.">An underground car park designed for safe, easy drop-off.</p></div>
+    </div>
+  </div></section>
+  <section class="s"><div class="w">
+    <h2 class="rv" data-ar="كيف <em>تصل</em>">Getting <em>there</em></h2>
+    <div class="g">
+      <div class="c rv"><h3 data-ar="المترو">Metro</h3><p class="m" data-ar="تقع الأكاديمية قبالة محطة مترو مارينا سنترال، فيمكن للضيوف القدوم بالمترو من مختلف أنحاء الدوحة.">NIA Lusail is opposite Marina Central metro station, so guests can come by metro from across Doha.</p></div>
+      <div class="c rv" style="--d:.08s"><h3 data-ar="المواقف">Parking</h3><p class="m" data-ar="في الحرم موقف سيارات تحت الأرض. سنؤكد ترتيبات مواقف الزوار للحدث.">The campus has an underground car park. Visitor parking arrangements for the event will be confirmed.</p></div>
+      <div class="c rv" style="--d:.16s"><h3 data-ar="سهولة الوصول">Accessibility</h3><p class="m" data-ar="نؤكد توفير مداخل بلا درج ومقاعد ودعم للضيوف الذين يحتاجون إليه.">We are confirming step-free access, seating and support for guests who need it.</p></div>
+      <div class="c rv" style="--d:.24s"><h3 data-ar="غرف الصلاة">Prayer rooms</h3><p class="m" data-ar="يضم الحرم مصليات. سنعلن أماكنها للضيوف قبل الحدث.">The campus has prayer rooms. We will share where guests can find them before the event.</p></div>
     </div>
   </div></section>
 </div>
@@ -339,9 +396,11 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
   <div class="w">
     <div id="join">
       <h3 data-ar="ابقَ على اطلاع">Stay in the loop</h3>
-      <p class="m" style="margin-bottom:14px;color:#aaa" data-ar="نراسلك فقط بأخبار TEDxYouth@NIA.">We only email you about TEDxYouth@NIA.</p>
-      <input id="em" type="email" placeholder="Email" aria-label="Email" autocomplete="email" inputmode="email"><br>
-      <input id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <p class="m" style="margin-bottom:14px;color:#aaa" data-ar="نراسلك فقط بأخبار TEDxYouth@NIA. نطلب اسمك ومدرستك لنعرف من هو على قائمتنا.">We only email you about TEDxYouth@NIA. We ask for your name and school so we know who is on our list.</p>
+      <input id="nm" type="text" placeholder="Full name" data-arp="الاسم الكامل" aria-label="Full name" autocomplete="name" maxlength="80"><br>
+      <input id="sc" type="text" placeholder="School" data-arp="المدرسة" aria-label="School" autocomplete="organization" maxlength="80"><br>
+      <input id="em" type="email" placeholder="Email" data-arp="البريد الإلكتروني" aria-label="Email" autocomplete="email" inputmode="email" maxlength="120"><br>
+      <input id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;width:1px;height:1px;min-height:0;margin:0;padding:0;border:0;overflow:hidden;opacity:0;pointer-events:none">
       <button class="b" id="sub" type="button" data-ar="اشترك">Subscribe</button>
       <p id="ok" role="status" hidden></p>
     </div>
@@ -356,7 +415,7 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
   <h3 data-ar="أضف إلى التقويم">Add to calendar</h3>
   <p data-ar="الأحد 28 مارس 2027، والوقت يُعلن قريبًا.">Sunday 28 March 2027. Start time to be announced.</p>
   <a class="b" id="ap" href="TEDxYouthNIA-2027.ics" data-ar="تقويم Apple أو Outlook">Apple Calendar or Outlook</a>
-  <a class="b o" id="gc" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=TEDxYouth%40NIA%202027&amp;dates=20270328/20270329&amp;details=Independent%20TEDx%20event.%20Venue%20and%20times%20to%20be%20announced.&amp;location=Qatar" data-ar="تقويم Google">Google Calendar</a>
+  <a class="b o" id="gc" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=TEDxYouth%40NIA%202027&amp;dates=20270328/20270329&amp;details=Independent%20TEDx%20event%20at%20Newton%20International%20Academy%2C%20Lusail.%20Start%20time%20to%20be%20announced.&amp;location=Newton%20International%20Academy%20Lusail%2C%20Qatar" data-ar="تقويم Google">Google Calendar</a>
   <button class="b o" id="cx" type="button" data-ar="إغلاق">Close</button></div></div>
 <div class="mbar" id="mbar"><span data-ar="28 مارس 2027">28 Mar 2027</span><a class="b jn" href="#join" data-ar="انضم للقائمة">Join the list</a></div>
 
@@ -370,10 +429,12 @@ var SP=[]; // add speakers: {n:'Name',r:'Role',t:'Talk title',b:'One-line bio'}
 function sc(i){var s=SP[i],a=function(t){return s?'':' data-ar="'+t+'"'};
 return '<article class="c sp rv" style="--d:'+i*.08+'s"><h3'+a('متحدث يُعلن قريبًا')+'>'+(s?s.n:'Speaker to be announced')+'</h3><p class="ro"'+a('الدور')+'>'+(s?s.r:'Role')+'</p><p'+a('عنوان الحديث وسيرة المتحدث قريبًا')+'>'+(s?s.t+'. '+s.b:'Talk title and bio coming soon.')+'</p></article>'}
 $('s1').innerHTML=[0,1,2,3].map(sc).join('');$('s2').innerHTML=[0,1,2,3,4,5].map(sc).join('');
-var ICS='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//TEDxYouthNIA//2027//EN\r\nBEGIN:VEVENT\r\nUID:tedxyouthnia-2027@tedxyouthnia\r\nDTSTAMP:20261111T000000Z\r\nDTSTART;VALUE=DATE:20270328\r\nDTEND;VALUE=DATE:20270329\r\nSUMMARY:TEDxYouth@NIA 2027\r\nLOCATION:Qatar\r\nDESCRIPTION:Venue and times to be announced.\r\nEND:VEVENT\r\nEND:VCALENDAR',cl=$('cal');
+var ICS='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//TEDxYouthNIA//2027//EN\r\nBEGIN:VEVENT\r\nUID:tedxyouthnia-2027@tedxyouthnia\r\nDTSTAMP:20261111T000000Z\r\nDTSTART;VALUE=DATE:20270328\r\nDTEND;VALUE=DATE:20270329\r\nSUMMARY:TEDxYouth@NIA 2027\r\nLOCATION:Newton International Academy Lusail\\, Lusail\\, Qatar\r\nDESCRIPTION:Start time to be announced.\r\nEND:VEVENT\r\nEND:VCALENDAR',cl=$('cal');
 function co(o){cl.hidden=!o;D.body.classList.toggle('lock',o)}
 $('ics').onclick=function(e){e.preventDefault();co(true)};
-$('cx').onclick=function(){co(false)};cl.onclick=function(e){if(e.target===cl)co(false)};
+$('cx').onclick=function(){co(false)};
+var mb=$('mapbox');function lm(){mb.classList.add('mf');mb.innerHTML='<iframe title="Map showing Newton International Academy, Lusail" src="https://www.google.com/maps?q=Newton%20International%20Academy%20Lusail%2C%20Qatar&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'}
+$('mapbtn').onclick=lm;if(/^https?:$/.test(location.protocol)&&!/claude/i.test(location.hostname))lm();cl.onclick=function(e){if(e.target===cl)co(false)};
 $('ap').onclick=function(e){e.preventDefault();var f=function(){location.href=URL.createObjectURL(new Blob([ICS],{type:'text/calendar;charset=utf-8'}))};fetch('TEDxYouthNIA-2027.ics',{method:'HEAD'}).then(function(r){r.ok?location.href='TEDxYouthNIA-2027.ics':f()}).catch(f)};
 function tk(){var d=Math.max(0,T-new Date()),v=[d/864e5,d/36e5%24,d/6e4%60,d/1e3%60];['d','h','m','s'].forEach(function(k,j){$(k).textContent=String(Math.floor(v[j])).padStart(2,'0')})}
 tk();setInterval(tk,1e3);
@@ -383,26 +444,41 @@ D.querySelectorAll('.rv,.n').forEach(function(e){io.observe(e)});
 D.querySelectorAll('.c').forEach(function(e){
 e.addEventListener('pointermove',function(v){if(v.pointerType!=='mouse')return;e.style.transition='transform .15s,border-color .3s';var r=e.getBoundingClientRect();e.style.transform='perspective(800px) rotateY('+((v.clientX-r.left)/r.width-.5)*10+'deg) rotateX('+(-((v.clientY-r.top)/r.height-.5)*10)+'deg) translateY(-4px)'});
 e.addEventListener('pointerleave',function(){e.style.transform=''})});
-addEventListener('scroll',function(){$('pr').style.transform='scaleX('+scrollY/Math.max(1,D.documentElement.scrollHeight-innerHeight)+')'},{passive:true});
+function sf(){$('pr').style.transform='scaleX('+scrollY/Math.max(1,D.documentElement.scrollHeight-innerHeight)+')';D.documentElement.classList.toggle('sc',scrollY>10)}addEventListener('scroll',sf,{passive:true});sf();
 var ar=0,mb2=$('mbar'),ly=scrollY,fv=0;
 new IntersectionObserver(function(e){fv=e[0].isIntersecting;if(fv)mb2.classList.remove('on')}).observe(D.querySelector('footer'));
 addEventListener('scroll',function(){var y=scrollY,d=y-ly;if(Math.abs(d)>6){mb2.classList.toggle('on',d>0&&y>220&&!fv);ly=y}},{passive:true});
 function L(a){ar=a;D.documentElement.lang=a?'ar':'en';D.documentElement.dir=a?'rtl':'ltr';
-D.querySelectorAll('[data-ar]').forEach(function(e){if(!e.dataset.en)e.dataset.en=e.innerHTML;e.innerHTML=a?e.dataset.ar:e.dataset.en});$('lt').textContent=a?'EN':'عربي';if(window.rs)rs()}
+D.querySelectorAll('[data-ar]').forEach(function(e){if(!e.dataset.en)e.dataset.en=e.innerHTML;e.innerHTML=a?e.dataset.ar:e.dataset.en});$('lt').textContent=a?'EN':'عربي';D.querySelectorAll('[data-arp]').forEach(function(e){if(!e.dataset.enp)e.dataset.enp=e.placeholder;e.placeholder=a?e.dataset.arp:e.dataset.enp});if(window.rs)rs(1)}
 var bz=0;
-$('lt').onclick=function(){if(bz)return;var a=!ar,w=$('wp');if(matchMedia('(prefers-reduced-motion:reduce)').matches){L(a);return}bz=1;var d=a?101:-101;
-w.textContent=a?'العربية':'English';w.style.transition='none';w.style.transform='translateX('+d+'%)';void w.offsetWidth;
-w.style.transition='transform .5s cubic-bezier(.7,0,.2,1)';w.style.transform='none';
-setTimeout(function(){L(a)},520);setTimeout(function(){w.style.transform='translateX('+(-d)+'%)'},820);setTimeout(function(){bz=0},1400)};
-function menu(o){$('nv').classList.toggle('open',o);D.body.classList.toggle('lock',o);$('mb').setAttribute('aria-expanded',o)}addEventListener('keydown',function(e){if(e.key==='Escape'){menu(false);co(false)}});addEventListener('resize',function(){if(innerWidth>860)menu(false)});
+$('lt').onclick=function(){if(bz)return;var a=!ar;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){L(a);return}
+bz=1;var h=D.documentElement,vh=innerHeight,els=[],fe=$('fe');
+try{D.querySelectorAll('header,.pg.on>*,footer,.mbar.on').forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom>-60&&r.top<vh+60){e.style.transformOrigin='50% '+(vh/2-r.top)+'px';els.push(e)}})}catch(x){}
+h.style.setProperty('--d',a?1:-1);if(window.fx)fx(a?1:-1);
+els.forEach(function(e){e.classList.add('fo')});
+[fe,$('sk')].forEach(function(x){x.classList.remove('on');void x.offsetWidth;x.classList.add('on')});
+setTimeout(function(){try{L(a)}catch(x){}els.forEach(function(e){e.classList.remove('fo');e.classList.add('fi')})},400);
+setTimeout(function(){els.forEach(function(e){e.classList.remove('fi','fo');e.style.transformOrigin=''});[fe,$('sk')].forEach(function(x){x.classList.remove('on')});bz=0},1300)};
+function menu(o){$('nv').classList.toggle('open',o);D.body.classList.toggle('lock',o);D.documentElement.classList.toggle('mo',o);$('mb').setAttribute('aria-expanded',o)}addEventListener('keydown',function(e){if(e.key==='Escape'){menu(false);co(false)}});addEventListener('resize',function(){if(innerWidth>860)menu(false)});
 $('mb').onclick=function(){menu(!$('nv').classList.contains('open'))};
 D.querySelectorAll('#nv a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
 D.querySelectorAll('.jn').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();menu(false);$('join').scrollIntoView({behavior:'smooth'});setTimeout(function(){$('em').focus({preventScroll:true})},600)})});
-var M={ok:['Thanks, you’re on the list. Check your inbox for a confirmation email.','شكرًا، تم تسجيلك. تحقق من بريدك الإلكتروني.'],bad:['Please enter a valid email address.','يرجى إدخال بريد إلكتروني صحيح.'],err:['Something went wrong. Please try again.','حدث خطأ ما. حاول مرة أخرى.'],soon:['Sign-ups open soon.','التسجيل يفتح قريبًا.']};
-function say(k){var o=$('ok');o.hidden=false;o.textContent=M[k][ar?1:0]}
-function sb(){var e=$('em').value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e))return say('bad');if(!ENDPOINT)return say('soon');$('sub').disabled=true;
-fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams({email:e,lang:ar?'ar':'en',company:$('hp').value})}).then(function(){say('ok');$('em').value=''}).catch(function(){say('err')}).then(function(){$('sub').disabled=false})}
-$('sub').onclick=sb;$('em').onkeydown=function(e){if(e.key==='Enter')sb()};
+var M={ok:['Thanks, you’re on the list. Check your inbox for a confirmation email.','شكرًا، تم تسجيلك. تحقق من بريدك الإلكتروني.'],bad:['Please enter a valid email address.','يرجى إدخال بريد إلكتروني صحيح.'],err:['Something went wrong. Please try again.','حدث خطأ ما. حاول مرة أخرى.'],soon:['Sign-ups open soon.','التسجيل يفتح قريبًا.'],need:['Please enter your name and school.','يرجى إدخال اسمك ومدرستك.']};
+function say(k){var o=$('ok');o.hidden=false;o.style.color=k==='ok'?'':'#ff6b5e';o.textContent=M[k][ar?1:0]}
+function sb(){var n=$('nm').value.trim(),c=$('sc').value.trim(),e=$('em').value.trim();
+var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e),m=[],f=[];
+if(n.length<2){m.push(['name','الاسم']);f.push($('nm'))}
+if(c.length<2){m.push(['school','المدرسة']);f.push($('sc'))}
+if(!ok){m.push(['email','البريد الإلكتروني']);f.push($('em'))}
+[$('nm'),$('sc'),$('em')].forEach(function(i){i.classList.toggle('bad',f.indexOf(i)>-1)});
+if(m.length){var en=m.map(function(x){return x[0]}),a=m.map(function(x,i){return i?'و'+x[1]:x[1]}),t;
+if(f.length===1&&f[0]===$('em')&&e)t=M.bad[ar?1:0];
+else t=ar?'يرجى إدخال '+a.join(' ')+'.':'Please enter your '+(en.length>1?en.slice(0,-1).join(', ')+' and '+en[en.length-1]:en[0])+'.';
+var o=$('ok');o.hidden=false;o.style.color='#ff6b5e';o.textContent=t;f[0].focus();return}
+if(!ENDPOINT)return say('soon');$('sub').disabled=true;
+fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:n,school:c,email:e,lang:ar?'ar':'en',company:$('hp').value})}).then(function(){say('ok');$('nm').value=$('sc').value=$('em').value=''}).catch(function(){say('err')}).then(function(){$('sub').disabled=false})}
+$('sub').onclick=sb;[$('nm'),$('sc'),$('em')].forEach(function(i){i.onkeydown=function(e){if(e.key==='Enter')sb()};i.oninput=function(){i.classList.remove('bad')}});
 function go(){var k=(location.hash||'#home').slice(1);if(!$('pg-'+k))k='home';
 D.querySelectorAll('.pg').forEach(function(e){e.classList.toggle('on',e.id==='pg-'+k)});
 D.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+k)});
@@ -432,20 +508,23 @@ var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAtt
 var P=new THREE.Points(pg,new THREE.PointsMaterial({color:0xffffff,size:.05,transparent:true,opacity:.65}));
 var L1=new THREE.PointLight(0xffffff,1.3);L1.position.set(5,5,8);var L2=new THREE.PointLight(0xff2b06,2.4,22);
 root.add(g,orb);S.add(root,P,new THREE.AmbientLight(0xffffff,.5),L1,L2);
-window.rs=function(){var W=c.clientWidth,H=c.clientHeight;if(!W||!H)return;var pt=W<H*.9,k=D.documentElement.dir==='rtl'?-1:1;
-R.setSize(W,H,false);cam.aspect=W/H;cam.position.z=pt?16:9.5;root.position.set(pt?0:2.8*k,pt?3.7:0,0);root.scale.setScalar(pt?.8:1);cam.updateProjectionMatrix();R.render(S,cam)};
-var tx=0,ty=0,mx=0,my=0,vis=true,t0=performance.now(),sp=RM?.3:1;
+window.rs=function(soft){var W=c.clientWidth,H=c.clientHeight;if(!W||!H)return;var pt=W<H*.9,k=D.documentElement.dir==='rtl'?-1:1;
+if(!soft)R.setSize(W,H,false);cam.aspect=W/H;cam.position.z=pt?16:9.5;
+if(pt){var up=13.255/H,tp=D.querySelector('header').offsetHeight+10,ey=D.querySelector('.hero .ey'),bt=Math.max((ey?ey.offsetTop:300)-10,tp+110);root.position.set(0,(H/2-(tp+bt)/2)*up,0);root.scale.setScalar(Math.min(.9,Math.max(.4,(bt-tp)*up/4.5)))}
+else{root.position.set(2.8*k,0,0);root.scale.setScalar(1)}cam.updateProjectionMatrix();R.render(S,cam)};
+var tx=0,ty=0,mx=0,my=0,vis=true,t0=performance.now(),sp=RM?.3:1,xt=-1,xd=1;window.fx=function(d){xt=performance.now();xd=d};
 hero.addEventListener('pointermove',function(e){tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
 new IntersectionObserver(function(e){vis=e[0].isIntersecting;hero.classList.toggle('off',!vis)}).observe(hero);
-hero.classList.add('gl');rs();var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;rs()}});
+hero.classList.add('gl');rs();if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){rs()});var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;rs()}});
 var fc=0,fs=0;
 (function f(now){requestAnimationFrame(f);if(!vis||D.hidden)return;
 if(fs>=0){fc++;if(!fs)fs=now;else if(now-fs>2500){if(fc<100&&R.getPixelRatio()>1){R.setPixelRatio(1);rs()}fs=-1}}
 var t=(now-t0)*sp,k=RM?1:1-Math.pow(1-Math.min((now-t0)/1600,1),4),z=Math.max(k,.001);
-mx+=(tx-mx)*.05;my+=(ty-my)*.05;g.scale.setScalar(z);orb.scale.setScalar(z);
-g.rotation.y=(1-k)*3+t*.0005+mx*1.1;g.rotation.x=my*.6+Math.sin(t*.0007)*.18;
+mx+=(tx-mx)*.05;my+=(ty-my)*.05;var q=0,pu=0;if(xt>0){var u=(now-xt)/1300;if(u<1){q=(u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2)*6.2832*xd;pu=Math.sin(Math.PI*u)}else xt=-1}
+g.scale.setScalar(z*(1+.3*pu));orb.scale.setScalar(z*(1+.15*pu));mat.emissive.setRGB(.2+.7*pu,.024+.12*pu,.02*pu);
+g.rotation.y=(1-k)*3+t*.0005+mx*1.1+q;g.rotation.x=my*.6+Math.sin(t*.0007)*.18;
 var w=Math.sin(t*.001)*.06;a.rotation.z=.62+w;b.rotation.z=-.62-w;
-ico.rotation.y=-t*.0003;ico.rotation.x=t*.0002;orb.rotation.z=t*.0009;
+ico.rotation.y=-t*.0003-q*.5;ico.rotation.x=t*.0002;orb.rotation.z=t*.0009+q*1.5;
 L2.position.set(Math.cos(t*.0012)*6,Math.sin(t*.0009)*4,4);
 P.rotation.y=t*.00004+scrollY*.0003;P.rotation.x=scrollY*.0002;
 R.render(S,cam)})(performance.now());
