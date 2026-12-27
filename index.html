@@ -4,25 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="format-detection" content="telephone=no">
-<meta name="description" content="TEDxYouth@NIA 2027: an independently organized TED event at Newton International Academy, Lusail, Qatar on 28 March 2027. Ideas worth spreading.">
+<meta name="description" content="TEDxNIA Youth 2027: an independently organized TED event at Newton International Academy, Lusail, Qatar on 27 March 2027. Ideas worth spreading.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="apple-mobile-web-app-title" content="TEDxYouth@NIA">
+<meta name="apple-mobile-web-app-title" content="TEDxNIA Youth">
 <!-- TODO: when your custom domain is live, change the two https://rm-science-website.github.io/Tedx-Preview-/ addresses below to it (full address, ending in /) -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="TEDxYouth@NIA">
-<meta property="og:title" content="TEDxYouth@NIA | 28 March 2027">
-<meta property="og:description" content="An independently organized TED event at Newton International Academy, Lusail, Qatar on 28 March 2027. Ideas worth spreading.">
+<meta property="og:site_name" content="TEDxNIA Youth">
+<meta property="og:title" content="TEDxNIA Youth | 27 March 2027">
+<meta property="og:description" content="An independently organized TED event at Newton International Academy, Lusail, Qatar on 27 March 2027. Ideas worth spreading.">
 <meta property="og:url" content="https://rm-science-website.github.io/Tedx-Preview-/">
-<meta property="og:image" content="https://rm-science-website.github.io/Tedx-Preview-/og-image-v3.jpg">
+<meta property="og:image" content="https://rm-science-website.github.io/Tedx-Preview-/og-image-v4.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="1200">
-<meta property="og:image:alt" content="TEDxYouth@NIA, Sunday 28 March 2027, Qatar">
+<meta property="og:image:alt" content="TEDxNIA Youth, Saturday 27 March 2027, Qatar">
 <meta name="twitter:card" content="summary_large_image">
-<title>TEDxYouth@NIA 2027 | 28 March 2027</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>TEDxNIA Youth 2027 | 27 March 2027</title>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Cairo:wght@600;900&display=swap" rel="stylesheet">
 <style>
 :root{--r:#E62B1E;--k:#000;--w:#fff}
@@ -59,7 +59,7 @@ nav{position:fixed;top:calc(68px + env(safe-area-inset-top,0px));right:0;bottom:
 nav.open{visibility:visible;opacity:1;clip-path:circle(150% at 50% 0);transition:clip-path .55s cubic-bezier(.7,0,.2,1),opacity .2s}
 nav a{font-size:clamp(40px,12vw,64px);font-weight:900;letter-spacing:-2px;line-height:1.1;opacity:0;transform:translateY(24px);transition:opacity .4s,transform .4s}
 nav.open a{opacity:1;transform:none}
-nav.open a:nth-child(2){transition-delay:.08s}nav.open a:nth-child(3){transition-delay:.16s}nav.open a:nth-child(4){transition-delay:.24s}}
+nav.open a:nth-child(2){transition-delay:.08s}nav.open a:nth-child(3){transition-delay:.16s}nav.open a:nth-child(4){transition-delay:.24s}nav.open a:nth-child(5){transition-delay:.32s}}
 .pg{display:none}.pg.on{display:block}
 .s{background:#fff;color:#000}.k{background:#000;color:#fff}
 section,.hd{padding:100px 5vw}
@@ -87,7 +87,7 @@ p+p{margin-top:16px}
 @keyframes sp{to{transform:rotate(360deg)}}
 .hero>*{position:relative;z-index:1}
 .hero>#gl{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0}
-.hero.gl .ring{display:none}
+.ring{transition:opacity .8s}.hero.gl .ring{opacity:0}.hero.gl .ring,.hero.gl .ring::before{animation-play-state:paused}
 .hero>.ring{position:absolute}
 .js .cd{display:grid}
 .hero .ey{color:#bbb;font-size:15px;margin-bottom:10px}
@@ -95,10 +95,10 @@ h1{font-size:clamp(64px,17vw,230px);letter-spacing:-.065em;line-height:.86}
 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .ln>span{display:block}
 .js .ln>span{transform:translateY(110%)}
-.ld .ln>span{animation:up 1.1s cubic-bezier(.2,.8,.2,1) both}
+.ld .ln>span{animation:up 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--ds,0s) + var(--x,0s))}
 @keyframes up{from{transform:translateY(110%)}to{transform:none}}
 .js .hero .fd{opacity:0}
-.ld .hero .fd{animation:fd .9s var(--d,.7s) both}
+.ld .hero .fd{animation:fd .9s calc(var(--d,.7s) + var(--ds,0s)) both}
 @keyframes fd{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .ld .fd:nth-child(3){--d:.1s}.ld .fd:nth-child(5){--d:.6s}.ld .fd:nth-child(6){--d:.8s}.ld .fd:nth-child(7){--d:1s}.ld .fd:nth-child(8){--d:1.2s}
 .hero .tag{font-size:clamp(20px,3vw,32px);font-weight:800;margin:20px 0 6px;max-width:700px;line-height:1.25;text-wrap:balance}
@@ -141,6 +141,55 @@ footer{background:#000;color:#ccc;padding:70px 5vw 40px;border-top:1px solid #22
 footer .w{display:grid;gap:34px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 footer h3{color:#fff;margin-bottom:12px}
 footer input.bad{border-color:var(--r)}
+.tl{list-style:none;padding:0;margin:8px 0 0}
+.ti{display:grid;grid-template-columns:minmax(92px,150px) 28px 1fr;column-gap:14px;padding-bottom:26px}
+.ti time{font-weight:800;font-size:15px;line-height:1.35;padding-top:5px}
+.rl{position:relative}
+.rl::before{content:"";position:absolute;left:50%;top:18px;bottom:-26px;width:2px;margin-left:-1px;background:#ddd}
+.ti:last-child .rl::before{display:none}
+.rl::after{content:"";position:absolute;left:50%;top:8px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#fff;border:3px solid #000}
+.ti.spk .rl::after{background:var(--r);border-color:var(--r)}
+.tc h3{font-size:22px;letter-spacing:-.02em;line-height:1.2;margin-bottom:4px}
+.tc p{color:#555}
+.du{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;padding:3px 12px;border-radius:99px;background:#eee;color:#000}
+.ti.spk .tc{background:#000;color:#fff;border-radius:20px;padding:18px 22px}
+.ti.spk .tc p{color:#aaa}.ti.spk .du{background:var(--r);color:#fff}
+.ti.br .tc h3{color:#666}.ti.br .tc{opacity:.9}
+@media(max-width:560px){.ti{grid-template-columns:84px 22px 1fr;column-gap:10px}.ti time{font-size:14px}.ti.spk .tc{padding:16px 18px}}
+@keyframes kbx{0%{clip-path:polygon(calc(50% + -0.02%) calc(50% + -0.02%),calc(50% + 0%) calc(50% + -0.01%),calc(50% + 0.02%) calc(50% + -0.02%),calc(50% + 0.01%) calc(50% + 0%),calc(50% + 0.02%) calc(50% + 0.02%),calc(50% + 0%) calc(50% + 0.01%),calc(50% + -0.02%) calc(50% + 0.02%),calc(50% + -0.01%) calc(50% + 0%));animation-timing-function:cubic-bezier(.25,0,.1,1)}34%{clip-path:polygon(calc(50% + -72%) calc(50% + -72%),calc(50% + 0%) calc(50% + -8%),calc(50% + 72%) calc(50% + -72%),calc(50% + 8%) calc(50% + 0%),calc(50% + 72%) calc(50% + 72%),calc(50% + 0%) calc(50% + 8%),calc(50% + -72%) calc(50% + 72%),calc(50% + -8%) calc(50% + 0%));animation-timing-function:linear}42%{clip-path:polygon(calc(50% + -72%) calc(50% + -72%),calc(50% + 0%) calc(50% + -8%),calc(50% + 72%) calc(50% + -72%),calc(50% + 8%) calc(50% + 0%),calc(50% + 72%) calc(50% + 72%),calc(50% + 0%) calc(50% + 8%),calc(50% + -72%) calc(50% + 72%),calc(50% + -8%) calc(50% + 0%));animation-timing-function:cubic-bezier(.6,0,.2,1)}100%{clip-path:polygon(calc(50% + -230%) calc(50% + -230%),calc(50% + 0%) calc(50% + -115%),calc(50% + 230%) calc(50% + -230%),calc(50% + 115%) calc(50% + 0%),calc(50% + 230%) calc(50% + 230%),calc(50% + 0%) calc(50% + 115%),calc(50% + -230%) calc(50% + 230%),calc(50% + -115%) calc(50% + 0%))}}
+.edge{display:none}
+html.intro{--ds:1.55s}
+html.intro:not(.id) #pg-home{position:relative}
+html.intro:not(.id) .edge{display:block;position:absolute;top:0;left:0;right:0;height:var(--hh,100svh);background:var(--r);pointer-events:none;clip-path:polygon(calc(50% + -0.02%) calc(50% + -0.02%),calc(50% + 0%) calc(50% + -0.01%),calc(50% + 0.02%) calc(50% + -0.02%),calc(50% + 0.01%) calc(50% + 0%),calc(50% + 0.02%) calc(50% + 0.02%),calc(50% + 0%) calc(50% + 0.01%),calc(50% + -0.02%) calc(50% + 0.02%),calc(50% + -0.01%) calc(50% + 0%))}
+html.intro:not(.id) .hero{clip-path:polygon(calc(50% + -0.02%) calc(50% + -0.02%),calc(50% + 0%) calc(50% + -0.01%),calc(50% + 0.02%) calc(50% + -0.02%),calc(50% + 0.01%) calc(50% + 0%),calc(50% + 0.02%) calc(50% + 0.02%),calc(50% + 0%) calc(50% + 0.01%),calc(50% + -0.02%) calc(50% + 0.02%),calc(50% + -0.01%) calc(50% + 0%))}
+html.intro.ld:not(.id) :is(.hero,.edge){animation:kbx 2.4s linear both}
+html.intro.ld:not(.id) .hero{animation-delay:.28s}
+html.intro.id .hero{animation:none;clip-path:none}
+html.intro:not(.ld) header{opacity:0}
+html.intro.ld header{animation:hin .9s 1.9s both}
+@keyframes hin{from{opacity:0}}
+.xb{display:none}
+.hero>.xb{display:block;position:absolute;z-index:0;left:calc(var(--xl,50%) - var(--xs,300px) / 2);top:calc(var(--xt,160px) - var(--xs,300px) / 2);width:var(--xs,300px);height:var(--xs,300px);pointer-events:none}
+html.js:not(.ld) .hero>.xb{opacity:0}
+html.intro{--xd:2.15s}
+html.ld .hero>.xb{animation:xf .4s ease-out var(--xd,.2s) backwards}
+@keyframes xf{from{opacity:0}}
+html.ld .xb .rg{animation:xd 1.3s cubic-bezier(.5,0,.2,1) var(--xd,.2s) backwards}
+@keyframes xd{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+html.ld .xb .ico{animation:xo 1.1s ease-out calc(var(--xd,.2s) + .2s) backwards}
+html.ld .xb .dot{animation:xo .6s ease-out calc(var(--xd,.2s) + 1.3s) backwards}
+@keyframes xo{from{opacity:0}}
+html.ld .xb .ba{animation:xa .95s cubic-bezier(.55,0,.2,1) calc(var(--xd,.2s) + .15s) backwards}
+html.ld .xb .bb{animation:xbk .95s cubic-bezier(.55,0,.2,1) calc(var(--xd,.2s) + .3s) backwards}
+@keyframes xa{from{transform:translate(-4.6px,-6.45px)}}
+@keyframes xbk{from{transform:translate(4.6px,-6.45px)}}
+html.ld .xb .ed,html.ld .xb .sd{animation:xo .5s ease-out calc(var(--xd,.2s) + 1.2s) backwards}
+.xb .pf{transform-box:fill-box;transform-origin:50% 50%;opacity:0}
+html.ld .xb .pf{animation:xp .9s cubic-bezier(.2,.7,.3,1) calc(var(--xd,.2s) + 1.15s) both}
+@keyframes xp{from{opacity:.9;transform:scale(.2)}to{opacity:0;transform:scale(1.75)}}
+.ring{display:none!important}
+.hero.h3 .xb{opacity:0;transition:opacity .7s}
+@media(prefers-reduced-motion:reduce){.edge{display:none!important}}
 .map{overflow:hidden;color:#ddd}.map h3{color:#fff;font-size:22px;margin-bottom:0}.map.mf{padding:0;display:block;background:#111}.map iframe{display:block;width:100%;height:380px;border:0}
 .th{position:relative;overflow:hidden;text-align:center}
 .th::before,.th::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;background-repeat:no-repeat;animation:tws 4s ease-in-out infinite alternate;background-image:radial-gradient(2px 2px at 8% 22%,#fff,transparent),radial-gradient(1.5px 1.5px at 18% 68%,#fff,transparent),radial-gradient(2px 2px at 31% 40%,#fff,transparent),radial-gradient(1.5px 1.5px at 44% 82%,#fff,transparent),radial-gradient(2px 2px at 58% 16%,#fff,transparent),radial-gradient(1.5px 1.5px at 71% 58%,#fff,transparent),radial-gradient(2px 2px at 83% 30%,#fff,transparent),radial-gradient(1.5px 1.5px at 92% 76%,#fff,transparent)}
@@ -171,9 +220,9 @@ html.lg main,html.lg footer{animation:lgin .7s ease}
 @keyframes lgin{from{opacity:0}}
 /* whole-page flip: each visible block turns around the middle of the screen, with depth, shading, a glare sweep and stars behind */
 .fo{animation:fo .42s cubic-bezier(.6,0,.9,.55) both}
-@keyframes fo{to{transform:perspective(1200px) translateZ(-150px) rotateX(4deg) rotateY(calc(var(--d) * 90deg));filter:brightness(.35)}}
+@keyframes fo{to{transform:perspective(1200px) translateZ(-150px) rotateX(4deg) rotateY(calc(var(--d) * 90deg));opacity:.2}}
 .fi{animation:fi2 .8s cubic-bezier(.2,1.12,.3,1) both}
-@keyframes fi2{from{transform:perspective(1200px) translateZ(-150px) rotateX(-4deg) rotateY(calc(var(--d) * -90deg));filter:brightness(.35)}}
+@keyframes fi2{from{transform:perspective(1200px) translateZ(-150px) rotateX(-4deg) rotateY(calc(var(--d) * -90deg));opacity:.2}}
 .sk{position:fixed;top:0;right:0;bottom:0;left:0;z-index:-1;opacity:0;pointer-events:none;background-repeat:no-repeat;background-image:radial-gradient(2px 2px at 6% 14%,#fff,transparent),radial-gradient(1.5px 1.5px at 14% 62%,#fff,transparent),radial-gradient(3px 3px at 22% 32%,#fff,transparent),radial-gradient(2px 2px at 30% 84%,#fff,transparent),radial-gradient(1.5px 1.5px at 38% 8%,#fff,transparent),radial-gradient(2px 2px at 46% 48%,#fff,transparent),radial-gradient(3px 3px at 54% 76%,#fff,transparent),radial-gradient(1.5px 1.5px at 62% 24%,#fff,transparent),radial-gradient(2px 2px at 70% 92%,#fff,transparent),radial-gradient(3px 3px at 78% 40%,#fff,transparent),radial-gradient(1.5px 1.5px at 86% 68%,#fff,transparent),radial-gradient(2px 2px at 93% 18%,#fff,transparent),radial-gradient(3px 3px at 44% 28%,#E62B1E,transparent),radial-gradient(3px 3px at 74% 58%,#E62B1E,transparent),radial-gradient(2px 2px at 18% 90%,#E62B1E,transparent)}
 .sk.on{animation:skf 1s ease-out both}
 @keyframes skf{0%{opacity:0;transform:scale(.85)}25%,65%{opacity:1}100%{opacity:0;transform:scale(1.6)}}
@@ -209,12 +258,12 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
 .s .c:hover{border-color:#e2e2e2}.k .c:hover{border-color:#2a2a2a}
 .c:hover h3::before{width:36px}
 .bd>a:hover::before{transform:translateY(101%)}}
-@media(max-width:860px){.hero::before{width:130vw;height:130vw;margin:-65vw 0 0 -65vw}.sp::after,.hd::after{animation:none}}
+@media(max-width:860px){.hero::before{width:130vw;height:130vw;margin:-65vw 0 0 -65vw;animation:none;opacity:.85}.sp::after,.hd::after{animation:none}.th::before{animation:none;opacity:.7}}
 .hero.off::before,.hero.off .ring{animation-play-state:paused}
 @media(max-width:860px){.hero{justify-content:flex-end;padding-top:calc(250px + env(safe-area-inset-top,0px));padding-bottom:44px}}
 @media(max-width:860px){.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.8) 28%,rgba(0,0,0,.55));pointer-events:none;z-index:0}}
 </style>
-<script>var h=document.documentElement;h.className='js';setTimeout(function(){h.classList.add('ld')},2500);if(/debug/.test(location.search))addEventListener('error',function(e){var d=document.createElement('pre');d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;font:12px monospace;padding:6px;margin:0;max-height:40vh;overflow:auto';d.textContent=e.message+' @'+e.lineno;document.body.appendChild(d)})</script>
+<script>var h=document.documentElement,hs=location.hash;h.className='js'+((!hs||hs==='#home')&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)?' intro':'');setTimeout(function(){h.classList.add('ld')},2500);if(/debug/.test(location.search))addEventListener('error',function(e){var d=document.createElement('pre');d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;font:12px monospace;padding:6px;margin:0;max-height:40vh;overflow:auto';d.textContent=e.message+' @'+e.lineno;document.body.appendChild(d)})</script>
 <noscript><style>.pg{display:block}#mb,#lt,.jn{display:none}</style></noscript>
 </head>
 <body>
@@ -223,9 +272,9 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
 <div class="fe" id="fe" aria-hidden="true"></div>
 <div class="sk" id="sk" aria-hidden="true"></div>
 <header>
-  <a class="logo" href="#home" aria-label="TEDxYouth@NIA home">TED<b>x</b><span>Youth<i class="at">@</i>NIA</span></a>
+  <a class="logo" href="#home" aria-label="TEDxNIA Youth home">TED<b>x</b><span>NIA Youth</span></a>
   <nav id="nv">
-    <a href="#home" data-ar="الرئيسية">Home</a><a href="#about" data-ar="عن الحدث">About</a><a href="#speakers" data-ar="المتحدثون">Speakers</a><a href="#venue" data-ar="المكان">Venue</a>
+    <a href="#home" data-ar="الرئيسية">Home</a><a href="#about" data-ar="عن الحدث">About</a><a href="#speakers" data-ar="المتحدثون">Speakers</a><a href="#schedule" data-ar="الجدول">Schedule</a><a href="#venue" data-ar="المكان">Venue</a>
   </nav>
   <a class="b hc jn" href="#join" data-ar="انضم للقائمة">Join the list</a>
   <button class="b o" id="lt" type="button">عربي</button>
@@ -235,19 +284,20 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
 <!-- HOME -->
 <main>
 <div class="pg on" id="pg-home">
+  <div class="edge" aria-hidden="true"></div>
   <div class="hero k">
-    <canvas id="gl" aria-hidden="true"></canvas><div class="ring" aria-hidden="true"></div>
+    <canvas id="gl" aria-hidden="true"></canvas><div class="xb" aria-hidden="true"><svg viewBox="-4.4 -4.4 8.8 8.8" width="100%" height="100%" aria-hidden="true" focusable="false"><defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#8f150d" stop-opacity="1"/><stop offset="0.12" stop-color="#d2281a" stop-opacity="1"/><stop offset="0.35" stop-color="#ff5a45" stop-opacity="1"/><stop offset="0.5" stop-color="#ff3a28" stop-opacity="1"/><stop offset="0.7" stop-color="#e02d1f" stop-opacity="1"/><stop offset="0.92" stop-color="#a31a10" stop-opacity="1"/><stop offset="1" stop-color="#7a1008" stop-opacity="1"/></linearGradient><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.36"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="cap" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="capb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.3"/></linearGradient><radialGradient id="xr"><stop offset="0" stop-color="#e62b1e" stop-opacity=".42"/><stop offset="1" stop-color="#e62b1e" stop-opacity="0"/></radialGradient><linearGradient id="xbv" gradientUnits="userSpaceOnUse" x1="-1.8" y1="-2.2" x2="1.8" y2="2.2"><stop offset="0" stop-color="#ffb0a2" stop-opacity="1"/><stop offset="0.3" stop-color="#ff4a35" stop-opacity="1"/><stop offset="0.62" stop-color="#c01a10" stop-opacity="1"/><stop offset="1" stop-color="#6a0b05" stop-opacity="1"/></linearGradient><linearGradient id="xfc" gradientUnits="userSpaceOnUse" x1="-1.8" y1="-2.2" x2="1.8" y2="2.2"><stop offset="0" stop-color="#ff5a45" stop-opacity="1"/><stop offset="0.45" stop-color="#f53a2b" stop-opacity="1"/><stop offset="1" stop-color="#c11d13" stop-opacity="1"/></linearGradient><linearGradient id="xgl" gradientUnits="userSpaceOnUse" x1="-1.8" y1="-2.2" x2="1.8" y2="2.2"><stop offset="0.2" stop-color="#fff" stop-opacity="0"/><stop offset="0.36" stop-color="#fff" stop-opacity="0.24"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><circle r="3.7" fill="url(#xr)"/><path class="ico" transform="scale(1.065)" d="M0.00 1.63L1.55 0.96 M0.00 -3.10L1.63 -2.64 M0.00 -0.00L1.55 -0.96 M-2.51 1.55L-1.55 0.96 M-0.96 2.51L0.96 2.51 M-0.96 2.51L0.96 2.51 M-2.64 -0.00L-2.51 -1.55 M-0.96 -2.51L0.96 -2.51 M2.51 -1.55L3.10 -0.00 M0.00 -0.00L0.00 -1.63 M0.96 -2.51L1.63 -2.64 M1.55 0.96L1.55 -0.96 M-1.55 -0.96L0.00 -0.00 M0.96 -2.51L1.63 -2.64 M1.55 -0.96L2.64 -0.00 M0.00 -0.00L0.00 -1.63 M1.55 0.96L2.51 1.55 M2.51 -1.55L2.64 -0.00 M-0.96 -2.51L0.00 -3.10 M-0.96 -2.51L0.00 -1.63 M-2.51 -1.55L-0.96 -2.51 M1.55 0.96L1.55 -0.96 M1.63 -2.64L2.51 -1.55 M-0.96 -2.51L0.00 -3.10 M0.96 2.51L1.63 2.64 M-2.51 -1.55L-1.63 -2.64 M1.63 2.64L2.51 1.55 M-2.64 -0.00L-2.51 1.55 M-2.51 1.55L-1.63 2.64 M0.00 -1.63L0.96 -2.51 M0.00 -0.00L1.55 -0.96 M0.96 -2.51L1.55 -0.96 M-3.10 -0.00L-2.51 1.55 M-2.51 -1.55L-1.55 -0.96 M0.96 2.51L1.63 2.64 M2.64 -0.00L3.10 -0.00 M-3.10 -0.00L-2.51 -1.55 M-1.55 -0.96L-0.96 -2.51 M2.51 -1.55L3.10 -0.00 M0.00 -3.10L0.96 -2.51 M-1.55 0.96L-1.55 -0.96 M2.51 -1.55L2.64 -0.00 M0.00 1.63L1.55 0.96 M0.00 1.63L0.96 2.51 M-2.51 -1.55L-1.55 -0.96 M1.55 0.96L2.64 -0.00 M-3.10 -0.00L-2.64 -0.00 M0.00 -1.63L1.55 -0.96 M-1.63 -2.64L-0.96 -2.51 M-1.55 -0.96L-0.96 -2.51 M2.51 1.55L3.10 -0.00 M-1.55 0.96L0.00 1.63 M-2.51 1.55L-0.96 2.51 M1.63 2.64L2.51 1.55 M2.51 1.55L2.64 -0.00 M2.64 -0.00L3.10 -0.00 M2.51 -1.55L2.51 -1.55 M-2.51 1.55L-1.55 0.96 M-1.55 -0.96L0.00 -0.00 M-2.64 -0.00L-1.55 0.96 M0.96 2.51L1.55 0.96 M0.00 1.63L0.00 -0.00 M-2.51 1.55L-2.51 1.55 M-0.96 -2.51L0.00 -1.63 M0.00 3.10L1.63 2.64 M2.51 1.55L2.64 -0.00 M-1.55 -0.96L0.00 -1.63 M0.00 -1.63L1.55 -0.96 M0.00 -3.10L0.96 -2.51 M-2.51 -1.55L-2.51 -1.55 M-2.64 -0.00L-1.55 0.96 M-2.64 -0.00L-2.51 -1.55 M0.96 -2.51L2.51 -1.55 M1.63 -2.64L2.51 -1.55 M-0.96 2.51L0.00 1.63 M2.51 1.55L2.51 1.55 M-2.51 -1.55L-1.63 -2.64 M-1.63 2.64L-0.96 2.51 M0.00 1.63L0.00 -0.00 M1.55 0.96L2.51 1.55 M-1.63 -2.64L-0.96 -2.51 M-2.51 1.55L-0.96 2.51 M-1.55 0.96L-0.96 2.51 M-3.10 -0.00L-2.64 -0.00 M-3.10 -0.00L-2.51 1.55 M-1.63 -2.64L0.00 -3.10 M0.96 2.51L2.51 1.55 M-2.64 -0.00L-1.55 -0.96 M-0.96 2.51L0.00 3.10 M-3.10 -0.00L-2.51 -1.55 M0.96 2.51L2.51 1.55 M0.00 -0.00L1.55 0.96 M-1.55 0.96L-0.96 2.51 M-1.63 2.64L-0.96 2.51 M0.00 -1.63L0.96 -2.51 M1.55 -0.96L2.51 -1.55 M2.51 1.55L3.10 -0.00 M-1.55 0.96L0.00 -0.00 M0.96 2.51L1.55 0.96 M0.00 3.10L0.96 2.51 M1.55 0.96L2.64 -0.00 M-2.64 -0.00L-2.51 1.55 M-1.55 0.96L0.00 -0.00 M-1.55 0.96L-1.55 -0.96 M1.55 -0.96L2.64 -0.00 M-0.96 2.51L0.00 3.10 M0.96 -2.51L1.55 -0.96 M-1.63 2.64L0.00 3.10 M0.00 -0.00L1.55 0.96 M0.00 3.10L0.96 2.51 M0.00 1.63L0.96 2.51 M0.96 -2.51L2.51 -1.55 M-1.55 0.96L0.00 1.63 M-2.64 -0.00L-1.55 -0.96 M-0.96 2.51L0.00 1.63 M1.55 -0.96L2.51 -1.55 M-2.51 -1.55L-0.96 -2.51 M-1.55 -0.96L0.00 -1.63 M-2.51 1.55L-1.63 2.64 M-0.96 -2.51L0.96 -2.51" fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="1" vector-effect="non-scaling-stroke"/><path class="rg" pathLength="1" d="M3.59 -1.39 L3.58 -1.49 L3.56 -1.58 L3.52 -1.67 L3.47 -1.75 L3.40 -1.82 L3.32 -1.89 L3.22 -1.95 L3.11 -2.00 L2.99 -2.04 L2.85 -2.07 L2.70 -2.09 L2.54 -2.11 L2.37 -2.11 L2.19 -2.11 L2.00 -2.09 L1.80 -2.07 L1.59 -2.04 L1.37 -2.00 L1.15 -1.95 L0.93 -1.90 L0.70 -1.83 L0.47 -1.76 L0.23 -1.68 L0.00 -1.59 L-0.23 -1.50 L-0.47 -1.40 L-0.70 -1.29 L-0.93 -1.18 L-1.15 -1.06 L-1.37 -0.94 L-1.59 -0.82 L-1.80 -0.69 L-2.00 -0.55 L-2.19 -0.42 L-2.37 -0.28 L-2.54 -0.15 L-2.70 -0.01 L-2.85 0.13 L-2.99 0.27 L-3.11 0.40 L-3.22 0.54 L-3.32 0.67 L-3.40 0.80 L-3.47 0.93 L-3.52 1.05 L-3.56 1.17 L-3.58 1.28 L-3.59 1.39 L-3.58 1.49 L-3.56 1.58 L-3.52 1.67 L-3.47 1.75 L-3.40 1.82 L-3.32 1.89 L-3.22 1.95 L-3.11 2.00 L-2.99 2.04 L-2.85 2.07 L-2.70 2.09 L-2.54 2.11 L-2.37 2.11 L-2.19 2.11 L-2.00 2.09 L-1.80 2.07 L-1.59 2.04 L-1.37 2.00 L-1.15 1.95 L-0.93 1.90 L-0.70 1.83 L-0.47 1.76 L-0.23 1.68 L-0.00 1.59 L0.23 1.50 L0.47 1.40 L0.70 1.29 L0.93 1.18 L1.15 1.06 L1.37 0.94 L1.59 0.82 L1.80 0.69 L2.00 0.55 L2.19 0.42 L2.37 0.28 L2.54 0.15 L2.70 0.01 L2.85 -0.13 L2.99 -0.27 L3.11 -0.40 L3.22 -0.54 L3.32 -0.67 L3.40 -0.80 L3.47 -0.93 L3.52 -1.05 L3.56 -1.17 L3.58 -1.28Z" fill="none" stroke="#e62b1e" stroke-width=".03"/><g class="ba"><g transform="rotate(-35.52)"><rect x="-.43" y="-2.35" width=".86" height="4.7" fill="url(#xbv)"/><rect x="-.3" y="-2.22" width=".6" height="4.44" fill="#ee3526"/></g></g><g class="bb"><g transform="rotate(35.52)"><rect x="-.43" y="-2.35" width=".86" height="4.7" fill="url(#xbv)"/><rect x="-.3" y="-2.22" width=".6" height="4.44" fill="#ee3526"/></g></g><g class="ed"><path d="M-1.715 1.663L-1.015 2.162L0.000 0.740L1.015 2.162L1.715 1.663L0.528 0.000L1.715 -1.663L1.015 -2.162L0.000 -0.740L-1.015 -2.162L-1.715 -1.663L-0.528 0.000Z" fill="url(#xbv)"/><path d="M-1.534 1.632L-1.046 1.981L0.000 0.516L1.046 1.981L1.534 1.632L0.369 0.000L1.534 -1.632L1.046 -1.981L0.000 -0.516L-1.046 -1.981L-1.534 -1.632L-0.369 0.000Z" fill="url(#xfc)"/><path d="M-1.534 1.632L-1.046 1.981L0.000 0.516L1.046 1.981L1.534 1.632L0.369 0.000L1.534 -1.632L1.046 -1.981L0.000 -0.516L-1.046 -1.981L-1.534 -1.632L-0.369 0.000Z" fill="url(#xgl)"/></g><circle class="pf" r="2.3" fill="none" stroke="#fff" stroke-width=".05"/><circle class="dot" cx="3.59" cy="-1.39" r=".17" fill="#fff"/></svg></div><div class="ring" aria-hidden="true"></div>
     <p class="ey fd" data-ar="x = حدث TED مستقل التنظيم">x = independently organized TED event</p>
-    <h1><span class="ln"><span>TED<em>x</em></span></span><span class="ln"><span style="animation-delay:.14s;font-size:.52em;letter-spacing:-.02em">Youth<i class="at">@</i>NIA</span></span></h1>
+    <h1><span class="ln"><span>TED<em>x</em></span></span><span class="ln"><span style="--x:.14s;font-size:.52em;letter-spacing:-.02em">NIA Youth</span></span></h1>
     <p class="tag fd" data-ar="أفكار تستحق الانتشار، من قلب الخليج.">Ideas worth <em>spreading</em>, from the heart of the Gulf.</p>
-    <p class="fd" style="font-weight:800" data-ar="الأحد 28 مارس 2027 · أكاديمية نيوتن الدولية، لوسيل، قطر">Sunday 28 March 2027 · NIA Lusail, Qatar</p>
-    <div class="cd fd" role="timer" aria-label="Countdown to 28 March 2027">
+    <p class="fd" style="font-weight:800" data-ar="السبت 27 مارس 2027 · أكاديمية نيوتن الدولية، لوسيل، قطر">Saturday 27 March 2027 · NIA Lusail, Qatar</p>
+    <div class="cd fd" role="timer" aria-label="Countdown to 27 March 2027">
       <div><strong id="d">00</strong><small data-ar="أيام">Days</small></div><div><strong id="h">00</strong><small data-ar="ساعات">Hours</small></div><div><strong id="m">00</strong><small data-ar="دقائق">Min</small></div><div><strong id="s">00</strong><small data-ar="ثوانٍ">Sec</small></div>
     </div>
     <div class="row fd"><a class="b" href="#speakers" data-ar="تعرّف على المتحدثين">Meet the speakers</a><a class="b o jn" href="#join" data-ar="انضم للقائمة">Join the list</a></div>
   </div>
   <div class="bd">
-    <div><small data-ar="التاريخ">Date</small><strong data-ar="الأحد 28 مارس 2027">Sunday 28 March 2027</strong></div>
+    <div><small data-ar="التاريخ">Date</small><strong data-ar="السبت 27 مارس 2027">Saturday 27 March 2027</strong></div>
     <div><small data-ar="الموقع">Location</small><strong data-ar="أكاديمية نيوتن الدولية، لوسيل">Newton International Academy, Lusail</strong></div>
     <a id="ics" href="#" role="button" aria-haspopup="dialog"><small data-ar="لا تفوّت الموعد">Don’t miss it</small><strong data-ar="أضف إلى التقويم ↓">Add to calendar ↓</strong></a>
   </div>
@@ -265,7 +315,7 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
   <section class="s">
     <div class="w">
       <h2 class="rv" data-ar="ما هو TEDx؟">What is <em>TEDx</em>?</h2>
-      <p class="lead rv" style="--d:.1s" data-ar="في إطار روح «أفكار تستحق الانتشار»، أطلقت TED برنامجًا يسمى TEDx: فعاليات محلية مستقلة التنظيم تجمع الناس لتجربة على غرار TED. اسم حدثنا TEDxYouth@NIA، حيث x = حدث TED مستقل التنظيم. ستجتمع في TEDxYouth@NIA أحاديث TED المصوّرة مع متحدثين مباشرين لإشعال نقاش عميق وتواصل حقيقي في مجموعة صغيرة. تقدّم مؤتمرات TED إرشادات عامة لبرنامج TEDx، لكن كل فعالية TEDx، ومنها فعاليتنا، يتولى تنظيمها أصحابها.">In the spirit of ideas worth spreading, TED has created a program called TEDx. TEDx is a program of local, self-organized events that bring people together to share a TED-like experience. Our event is called TEDxYouth@NIA, where x = independently organized TED event. At our TEDxYouth@NIA event, TEDTalks video and live speakers will combine to spark deep discussion and connection in a small group. The TED Conference provides general guidance for the TEDx program, but individual TEDx events, including ours, are self-organized.</p>
+      <p class="lead rv" style="--d:.1s" data-ar="في إطار روح «أفكار تستحق الانتشار»، أطلقت TED برنامجًا يسمى TEDx: فعاليات محلية مستقلة التنظيم تجمع الناس لتجربة على غرار TED. اسم حدثنا TEDxNIA Youth، حيث x = حدث TED مستقل التنظيم. ستجتمع في TEDxNIA Youth أحاديث TED المصوّرة مع متحدثين مباشرين لإشعال نقاش عميق وتواصل حقيقي في مجموعة صغيرة. تقدّم مؤتمرات TED إرشادات عامة لبرنامج TEDx، لكن كل فعالية TEDx، ومنها فعاليتنا، يتولى تنظيمها أصحابها.">In the spirit of ideas worth spreading, TED has created a program called TEDx. TEDx is a program of local, self-organized events that bring people together to share a TED-like experience. Our event is called TEDxNIA Youth, where x = independently organized TED event. At our TEDxNIA Youth event, TEDTalks video and live speakers will combine to spark deep discussion and connection in a small group. The TED Conference provides general guidance for the TEDx program, but individual TEDx events, including ours, are self-organized.</p>
       <div class="row rv" style="--d:.2s"><a class="b" href="https://www.ted.com/tedx" target="_blank" rel="noopener" data-ar="اكتشف برنامج TEDx ↗">Explore the TEDx program ↗</a><a class="b o" href="#about" data-ar="عن الحدث">About the event</a></div>
     </div>
   </section>
@@ -274,9 +324,9 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
     <div class="w">
       <h2 class="rv" data-ar="يوم واحد. منصة واحدة. أفكار كبيرة.">One day. One stage. <em>Big ideas.</em></h2>
       <div class="g">
-        <div class="st rv"><div class="n" data-t="28">0</div><p class="m" data-ar="مارس 2027، موعدنا مع الأفكار.">March 2027: the day curious minds from across Qatar and beyond come together in one room.</p></div>
-        <div class="st rv" style="--d:.1s"><div class="n" data-t="18">0</div><p class="m" data-ar="الحد الأقصى بالدقائق لكل حديث.">Minutes at most per talk. Every speaker has to make their idea count, and every listener stays with it.</p></div>
-        <div class="st rv" style="--d:.2s"><div class="n" data-t="1">0</div><p class="m" data-ar="حدث واحد مستقل التنظيم.">Independently organized event, built locally by volunteers who believe a conversation can change a community.</p></div>
+        <div class="st rv"><div class="n" data-t="27">0</div><p class="m" data-ar="مارس 2027، موعدنا مع الأفكار.">March 2027: the day curious minds from across Qatar and beyond come together in one room.</p></div>
+        <div class="st rv" style="--d:.1s"><div class="n" data-t="3">0</div><p class="m" data-ar="جلسات للمتحدثين في عصر واحد، كل جلسة مليئة بأفكار تستحق المشاركة.">Speaker sessions in one afternoon, each one packed with ideas worth sharing.</p></div>
+        <div class="st rv" style="--d:.2s"><div class="n" data-t="2">0</div><p class="m" data-ar="استراحتان لتستعيد نشاطك وتتحدث مع المتحدثين وبقية الضيوف.">Breaks, so you can recharge and talk with speakers and other guests.</p></div>
       </div>
     </div>
   </section>
@@ -305,18 +355,18 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
     <div class="w">
       <h2 class="rv" data-ar="التاريخ والمكان">Date and <em>place</em></h2>
       <dl class="dl rv">
-        <div><dt data-ar="التاريخ">Date</dt><dd data-ar="الأحد 28 مارس 2027">Sunday, 28 March 2027</dd></div>
+        <div><dt data-ar="التاريخ">Date</dt><dd data-ar="السبت 27 مارس 2027">Saturday, 27 March 2027</dd></div>
         <div><dt data-ar="الموقع">Location</dt><dd data-ar="لوسيل، قطر">Lusail, Qatar</dd></div>
         <div><dt data-ar="المكان">Venue</dt><dd data-ar="أكاديمية نيوتن الدولية، لوسيل، قبالة محطة مترو مارينا سنترال.">Newton International Academy, Lusail, opposite Marina Central metro station.</dd></div>
       </dl>
-      <div class="row"><a class="b" href="#venue" data-ar="تفاصيل المكان">Venue details</a></div>
+      <div class="row"><a class="b" href="#venue" data-ar="تفاصيل المكان">Venue details</a><a class="b o" href="#schedule" data-ar="شاهد الجدول">See the schedule</a></div>
     </div>
   </section>
 
   <section class="cta">
     <div class="w">
       <h2 class="rv" data-ar="كن أول من يعرف">Be the first to <em>know</em></h2>
-      <p class="lead rv" style="margin:auto" data-ar="اشترك لتصلك أخبار TEDxYouth@NIA عن المتحدثين والمكان والتسجيل.">Join our list for TEDxYouth@NIA news on speakers, the venue and registration.</p>
+      <p class="lead rv" style="margin:auto" data-ar="اشترك لتصلك أخبار TEDxNIA Youth عن المتحدثين والمكان والتسجيل.">Join our list for TEDxNIA Youth news on speakers, the venue and registration.</p>
       <div class="row rv" style="justify-content:center"><a class="b jn" href="#join" data-ar="انضم للقائمة">Join the list</a></div>
     </div>
   </section>
@@ -324,19 +374,19 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
 
 <!-- ABOUT -->
 <div class="pg" id="pg-about">
-  <div class="hd k"><div class="w"><span class="eb" data-ar="عن الحدث">About</span><h1 style="font-size:clamp(46px,10vw,130px)" data-ar="أفكار تستحق الانتشار">Ideas worth <em>spreading</em></h1><p class="lead m" style="margin-top:26px" data-ar="TEDxYouth@NIA مساحة محلية يلتقي فيها الفضول بالتجربة.">TEDxYouth@NIA is a local space where curiosity meets lived experience: one day, one stage, and a room full of people ready to listen.</p></div></div>
+  <div class="hd k"><div class="w"><span class="eb" data-ar="عن الحدث">About</span><h1 style="font-size:clamp(46px,10vw,130px)" data-ar="أفكار تستحق الانتشار">Ideas worth <em>spreading</em></h1><p class="lead m" style="margin-top:26px" data-ar="TEDxNIA Youth مساحة محلية يلتقي فيها الفضول بالتجربة.">TEDxNIA Youth is a local space where curiosity meets lived experience: one day, one stage, and a room full of people ready to listen.</p></div></div>
   <section class="s"><div class="w">
-    <h2 class="rv" data-ar="عن TEDxYouth@NIA">About <em>TEDxYouth@NIA</em></h2>
-    <p class="lead rv" data-ar="يُقام TEDxYouth@NIA 2027 يوم الأحد 28 مارس 2027 في أكاديمية نيوتن الدولية بلوسيل، قطر. يعمل فريقنا من المتطوعين المحليين على انتقاء أحاديث من أشخاص في مجتمعنا تستحق أعمالهم وقصصهم جمهورًا أوسع.">TEDxYouth@NIA 2027 takes place on Sunday, 28 March 2027, at Newton International Academy in Lusail, Qatar. Our team of local volunteers is curating talks from people across our community whose work and stories deserve a wider audience.</p>
+    <h2 class="rv" data-ar="عن TEDxNIA Youth">About <em>TEDxNIA Youth</em></h2>
+    <p class="lead rv" data-ar="يُقام TEDxNIA Youth 2027 يوم السبت 27 مارس 2027 في أكاديمية نيوتن الدولية بلوسيل، قطر. يعمل فريقنا من المتطوعين المحليين على انتقاء أحاديث من أشخاص في مجتمعنا تستحق أعمالهم وقصصهم جمهورًا أوسع.">TEDxNIA Youth 2027 takes place on Saturday, 27 March 2027, at Newton International Academy in Lusail, Qatar. Our team of local volunteers is curating talks from people across our community whose work and stories deserve a wider audience.</p>
     <div class="g">
       <div class="c rv"><h3 data-ar="موضوعنا">Our theme</h3><p class="m" data-ar="الهبوط بين النجوم: أن تسعى إلى هدف واحد، فتكتشف شيئًا أعظم وأكثر معنى في الطريق.">Land Among the Stars: aiming for one goal but discovering something greater and more meaningful along the way.</p></div>
-      <div class="c rv" style="--d:.1s"><h3 data-ar="كيف يُبنى الحديث">How a talk is built</h3><p class="m" data-ar="يعمل كل متحدث مع فريق الانتقاء لدينا لصياغة فكرة واحدة واضحة، تُجرَّب في البروفة وتُقدَّم مباشرة في 18 دقيقة أو أقل.">Each speaker works with our curation team to shape one clear idea, tested in rehearsal and delivered live in 18 minutes or less.</p></div>
+      <div class="c rv" style="--d:.1s"><h3 data-ar="كيف يُبنى الحديث">How a talk is built</h3><p class="m" data-ar="يعمل كل متحدث مع فريق الانتقاء لدينا لصياغة فكرة واحدة واضحة، تُجرَّب في البروفة وتُقدَّم مباشرة على المنصة.">Each speaker works with our curation team to shape one clear idea, tested in rehearsal and delivered live on stage.</p></div>
       <div class="c rv" style="--d:.2s"><h3 data-ar="من ينظّمنا">Who organizes this</h3><p class="m" data-ar="فريق متطوعين ينظّم نفسه بنفسه. نقيم هذا الحدث بشكل مستقل برخصة من TED.">A self-organized team of volunteers. We run this event independently, under license from TED.</p></div>
     </div>
   </div></section>
   <section class="k"><div class="w">
     <h2 class="rv" data-ar="عن TEDx">About <em>TEDx</em></h2>
-    <p class="lead rv" data-ar="في إطار روح «أفكار تستحق الانتشار»، أطلقت TED برنامجًا يسمى TEDx: فعاليات محلية مستقلة التنظيم تجمع الناس لتجربة على غرار TED. اسم حدثنا TEDxYouth@NIA، حيث x = حدث TED مستقل التنظيم. ستجتمع في TEDxYouth@NIA أحاديث TED المصوّرة مع متحدثين مباشرين لإشعال نقاش عميق وتواصل حقيقي في مجموعة صغيرة. تقدّم مؤتمرات TED إرشادات عامة لبرنامج TEDx، لكن كل فعالية TEDx، ومنها فعاليتنا، يتولى تنظيمها أصحابها.">In the spirit of ideas worth spreading, TED has created a program called TEDx. TEDx is a program of local, self-organized events that bring people together to share a TED-like experience. Our event is called TEDxYouth@NIA, where x = independently organized TED event. At our TEDxYouth@NIA event, TEDTalks video and live speakers will combine to spark deep discussion and connection in a small group. The TED Conference provides general guidance for the TEDx program, but individual TEDx events, including ours, are self-organized.</p>
+    <p class="lead rv" data-ar="في إطار روح «أفكار تستحق الانتشار»، أطلقت TED برنامجًا يسمى TEDx: فعاليات محلية مستقلة التنظيم تجمع الناس لتجربة على غرار TED. اسم حدثنا TEDxNIA Youth، حيث x = حدث TED مستقل التنظيم. ستجتمع في TEDxNIA Youth أحاديث TED المصوّرة مع متحدثين مباشرين لإشعال نقاش عميق وتواصل حقيقي في مجموعة صغيرة. تقدّم مؤتمرات TED إرشادات عامة لبرنامج TEDx، لكن كل فعالية TEDx، ومنها فعاليتنا، يتولى تنظيمها أصحابها.">In the spirit of ideas worth spreading, TED has created a program called TEDx. TEDx is a program of local, self-organized events that bring people together to share a TED-like experience. Our event is called TEDxNIA Youth, where x = independently organized TED event. At our TEDxNIA Youth event, TEDTalks video and live speakers will combine to spark deep discussion and connection in a small group. The TED Conference provides general guidance for the TEDx program, but individual TEDx events, including ours, are self-organized.</p>
     <div class="row"><a class="b" href="https://www.ted.com/tedx" target="_blank" rel="noopener" data-ar="برنامج TEDx ↗">Visit the TEDx program ↗</a></div>
   </div></section>
   <section class="s"><div class="w">
@@ -349,27 +399,45 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
 
 <!-- SPEAKERS -->
 <div class="pg" id="pg-speakers">
-  <div class="hd k"><div class="w"><span class="eb" data-ar="المتحدثون">Live speakers</span><h1 style="font-size:clamp(46px,10vw,130px)" data-ar="أصوات على المنصة">Voices on <em>stage</em></h1><p class="lead m" style="margin-top:26px" data-ar="سنعلن عن المتحدثين هنا فور تأكيدهم.">Each speaker brings one idea, shaped with our curation team and shared live on 28 March 2027. Names, bios and talk titles appear here as they are confirmed.</p></div></div>
+  <div class="hd k"><div class="w"><span class="eb" data-ar="المتحدثون">Live speakers</span><h1 style="font-size:clamp(46px,10vw,130px)" data-ar="أصوات على المنصة">Voices on <em>stage</em></h1><p class="lead m" style="margin-top:26px" data-ar="سنعلن عن المتحدثين هنا فور تأكيدهم.">Each speaker brings one idea, shaped with our curation team and shared live on 27 March 2027. Names, bios and talk titles appear here as they are confirmed.</p></div></div>
   <section class="s"><div class="w"><div class="g" id="s2" style="margin-top:0"></div>
     <div class="row"><a class="b jn" href="#join" data-ar="انضم للقائمة">Get speaker announcements</a></div></div></section>
 </div>
 
+<!-- SCHEDULE -->
+<div class="pg" id="pg-schedule">
+  <div class="hd k"><div class="w"><span class="eb" data-ar="الجدول">Schedule</span><h1 style="font-size:clamp(46px,10vw,130px)" data-ar="يوم من <em>الأفكار</em>">A day of <em>ideas</em></h1><p class="lead m" style="margin-top:26px" data-ar="السبت 27 مارس 2027 في أكاديمية نيوتن الدولية بلوسيل. تُفتح الأبواب عند 2:30 م.">Saturday 27 March 2027 at Newton International Academy, Lusail. Doors open at 2:30 pm.</p></div></div>
+  <section class="s"><div class="w">
+    <ol class="tl">
+<li class="ti reg rv" style="--d:0.0s"><time data-ar="2:30 م – 3:00 م">2:30 pm – 3:00 pm</time><span class="rl"></span><div class="tc"><h3 data-ar="التسجيل">Registration</h3><p class="m" data-ar="تُفتح الأبواب. سجّل حضورك واختر مقعدك.">Doors open. Check in and find your seat.</p><span class="du" data-ar="30 دقيقة">30 min</span></div></li>
+<li class="ti cer rv" style="--d:0.05s"><time data-ar="3:00 م – 3:20 م">3:00 pm – 3:20 pm</time><span class="rl"></span><div class="tc"><h3 data-ar="حفل الافتتاح">Opening Ceremony</h3><p class="m" data-ar="نرحّب بكم ونفتتح فعاليات هذا العصر.">We welcome you and set the tone for the afternoon.</p><span class="du" data-ar="20 دقيقة">20 min</span></div></li>
+<li class="ti spk rv" style="--d:0.1s"><time data-ar="3:20 م – 3:40 م">3:20 pm – 3:40 pm</time><span class="rl"></span><div class="tc"><h3 data-ar="جلسة المتحدثين">Speakers Session</h3><p class="m" data-ar="أحاديث مباشرة من متحدثينا.">Live talks from our speakers.</p><span class="du" data-ar="20 دقيقة">20 min</span></div></li>
+<li class="ti br rv" style="--d:0.15s"><time data-ar="3:40 م – 4:10 م">3:40 pm – 4:10 pm</time><span class="rl"></span><div class="tc"><h3 data-ar="استراحة">Break</h3><p class="m" data-ar="وقت لتستعيد نشاطك وتتحدث مع المتحدثين وبقية الضيوف.">Time to recharge and talk with speakers and other guests.</p><span class="du" data-ar="30 دقيقة">30 min</span></div></li>
+<li class="ti spk rv" style="--d:0.2s"><time data-ar="4:10 م – 4:40 م">4:10 pm – 4:40 pm</time><span class="rl"></span><div class="tc"><h3 data-ar="جلسة المتحدثين">Speakers Session</h3><p class="m" data-ar="المزيد من الأحاديث المباشرة وأفكار تستحق الانتشار.">More live talks, with more ideas worth spreading.</p><span class="du" data-ar="30 دقيقة">30 min</span></div></li>
+<li class="ti br rv" style="--d:0.25s"><time data-ar="4:40 م – 5:10 م">4:40 pm – 5:10 pm</time><span class="rl"></span><div class="tc"><h3 data-ar="استراحة">Break</h3><p class="m" data-ar="فرصة أخرى لتستريح وتتواصل مع الآخرين.">Another chance to stretch, recharge and connect.</p><span class="du" data-ar="30 دقيقة">30 min</span></div></li>
+<li class="ti spk rv" style="--d:0.3s"><time data-ar="5:10 م – 5:30 م">5:10 pm – 5:30 pm</time><span class="rl"></span><div class="tc"><h3 data-ar="جلسة المتحدثين">Speakers Session</h3><p class="m" data-ar="آخر الأحاديث المباشرة في هذا اليوم.">The final live talks of the day.</p><span class="du" data-ar="20 دقيقة">20 min</span></div></li>
+<li class="ti cer rv" style="--d:0.35s"><time data-ar="5:30 م – 6:00 م">5:30 pm – 6:00 pm</time><span class="rl"></span><div class="tc"><h3 data-ar="حفل الختام">Closing Ceremony</h3><p class="m" data-ar="كلمات الختام ونهاية اليوم.">Closing words, and the end of the day.</p><span class="du" data-ar="30 دقيقة">30 min</span></div></li>
+    </ol>
+    <div class="row"><a class="b" href="#" id="ics2" data-ar="أضف إلى التقويم">Add to calendar</a><a class="b o" href="#venue" data-ar="تفاصيل المكان">Venue details</a></div>
+  </div></section>
+</div>
+
 <!-- VENUE -->
 <div class="pg" id="pg-venue">
-  <div class="hd k"><div class="w"><span class="eb" data-ar="المكان">Venue</span><h1 style="font-size:clamp(36px,8.2vw,110px)" data-ar="أكاديمية نيوتن الدولية، <em>لوسيل</em>">Newton International Academy, <em>Lusail</em></h1><p class="lead m" style="margin-top:26px" data-ar="يُقام TEDxYouth@NIA 2027 يوم الأحد 28 مارس 2027 في لوسيل، قطر.">TEDxYouth@NIA 2027 takes place on Sunday, 28 March 2027, in Lusail, Qatar.</p></div></div>
+  <div class="hd k"><div class="w"><span class="eb" data-ar="المكان">Venue</span><h1 style="font-size:clamp(36px,8.2vw,110px)" data-ar="أكاديمية نيوتن الدولية، <em>لوسيل</em>">Newton International Academy, <em>Lusail</em></h1><p class="lead m" style="margin-top:26px" data-ar="يُقام TEDxNIA Youth 2027 يوم السبت 27 مارس 2027 في لوسيل، قطر.">TEDxNIA Youth 2027 takes place on Saturday, 27 March 2027, in Lusail, Qatar.</p></div></div>
   <section class="s"><div class="w">
     <h2 class="rv" data-ar="عن المكان">About the <em>venue</em></h2>
     <p class="lead rv" data-ar="أكاديمية نيوتن الدولية – لوسيل (NIA Lusail) مدرسة دولية بريطانية في قلب لوسيل، على مسافة قصيرة من اللؤلؤة. تقع قبالة محطة مترو مارينا سنترال، فيسهل الوصول إليها من مختلف أنحاء الدوحة.">Newton International Academy, Lusail (NIA Lusail) is a British international school in the heart of Lusail, just a short distance from The Pearl. It sits opposite Marina Central metro station, so it is easy to reach from across Doha.</p>
     <p class="m rv" style="--d:.1s;max-width:760px" data-ar="افتُتحت الأكاديمية في أغسطس 2025، وتستضيف حدثنا. من مرافقها مكتبات جيدة التجهيز، ومسبح بالحجم الأولمبي، ومسرح، وموقف سيارات تحت الأرض.">The academy opened in August 2025 and hosts our event. Its facilities include well-resourced libraries, an Olympic-size swimming pool, a theatre and an underground car park.</p>
     <dl class="dl rv">
-      <div><dt data-ar="التاريخ">Date</dt><dd data-ar="الأحد 28 مارس 2027">Sunday, 28 March 2027</dd></div>
-      <div><dt data-ar="وقت البدء">Start time</dt><dd data-ar="يُعلن قريبًا">To be announced</dd></div>
+      <div><dt data-ar="التاريخ">Date</dt><dd data-ar="السبت 27 مارس 2027">Saturday, 27 March 2027</dd></div>
+      <div><dt data-ar="الوقت">Time</dt><dd data-ar="من 2:30 م إلى 6:00 م (يبدأ التسجيل 2:30 م)">2:30 pm to 6:00 pm (registration opens at 2:30 pm)</dd></div>
       <div><dt data-ar="المكان">Venue</dt><dd data-ar="أكاديمية نيوتن الدولية، لوسيل">Newton International Academy, Lusail</dd></div>
       <div><dt data-ar="الموقع">Location</dt><dd data-ar="لوسيل، قطر">Lusail, Qatar</dd></div>
       <div><dt data-ar="العنوان">Address</dt><dd data-ar="لوسيل، قبالة محطة مترو مارينا سنترال. سنضيف العنوان الكامل فور تأكيده.">Lusail, opposite Marina Central metro station. The full street address will be added once confirmed.</dd></div>
     </dl>
     <div class="map rv" id="mapbox"><div><div class="pin"></div><h3 data-ar="أكاديمية نيوتن الدولية، لوسيل">Newton International Academy, Lusail</h3><p style="margin:6px 0 18px" data-ar="قبالة محطة مترو مارينا سنترال">Opposite Marina Central metro station</p><button class="b" id="mapbtn" type="button" data-ar="اعرض الخريطة التفاعلية">Show interactive map</button></div></div>
-    <div class="row rv"><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=Newton+International+Academy+Lusail+Qatar" target="_blank" rel="noopener" data-ar="افتح في خرائط Google">Open in Google Maps</a><a class="b o" href="https://maps.apple.com/?q=Newton%20International%20Academy%20Lusail%20Qatar" target="_blank" rel="noopener" data-ar="خرائط Apple">Apple Maps</a><a class="b o" href="https://waze.com/ul?q=Newton%20International%20Academy%20Lusail%20Qatar&amp;navigate=yes" target="_blank" rel="noopener">Waze</a></div>
+    <div class="row rv"><a class="b" href="https://maps.app.goo.gl/V5YoAYDicHEF3yyF9" target="_blank" rel="noopener" data-ar="افتح في خرائط Google">Open in Google Maps</a><a class="b o" href="https://maps.apple.com/?q=Newton%20International%20Academy%20-%20Lusail&amp;ll=25.389434%2C51.523871" target="_blank" rel="noopener" data-ar="خرائط Apple">Apple Maps</a><a class="b o" href="https://waze.com/ul?q=Newton%20International%20Academy%20Lusail&amp;ll=25.389434%2C51.523871&amp;navigate=yes" target="_blank" rel="noopener">Waze</a></div>
   </div></section>
   <section class="k"><div class="w">
     <h2 class="rv" data-ar="في <em>الحرم</em>">On <em>campus</em></h2>
@@ -396,7 +464,7 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
   <div class="w">
     <div id="join">
       <h3 data-ar="ابقَ على اطلاع">Stay in the loop</h3>
-      <p class="m" style="margin-bottom:14px;color:#aaa" data-ar="نراسلك فقط بأخبار TEDxYouth@NIA. نطلب اسمك ومدرستك لنعرف من هو على قائمتنا.">We only email you about TEDxYouth@NIA. We ask for your name and school so we know who is on our list.</p>
+      <p class="m" style="margin-bottom:14px;color:#aaa" data-ar="نراسلك فقط بأخبار TEDxNIA Youth. نطلب اسمك ومدرستك لنعرف من هو على قائمتنا.">We only email you about TEDxNIA Youth. We ask for your name and school so we know who is on our list.</p>
       <input id="nm" type="text" placeholder="Full name" data-arp="الاسم الكامل" aria-label="Full name" autocomplete="name" maxlength="80"><br>
       <input id="sc" type="text" placeholder="School" data-arp="المدرسة" aria-label="School" autocomplete="organization" maxlength="80"><br>
       <input id="em" type="email" placeholder="Email" data-arp="البريد الإلكتروني" aria-label="Email" autocomplete="email" inputmode="email" maxlength="120"><br>
@@ -413,29 +481,36 @@ footer{padding:56px 6vw calc(36px + env(safe-area-inset-bottom,0px))}}
 </footer>
 <div class="cal" id="cal" hidden role="dialog" aria-modal="true" aria-label="Add to calendar"><div class="cb">
   <h3 data-ar="أضف إلى التقويم">Add to calendar</h3>
-  <p data-ar="الأحد 28 مارس 2027، والوقت يُعلن قريبًا.">Sunday 28 March 2027. Start time to be announced.</p>
-  <a class="b" id="ap" href="TEDxYouthNIA-2027.ics" data-ar="تقويم Apple أو Outlook">Apple Calendar or Outlook</a>
-  <a class="b o" id="gc" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=TEDxYouth%40NIA%202027&amp;dates=20270328/20270329&amp;details=Independent%20TEDx%20event%20at%20Newton%20International%20Academy%2C%20Lusail.%20Start%20time%20to%20be%20announced.&amp;location=Newton%20International%20Academy%20Lusail%2C%20Qatar" data-ar="تقويم Google">Google Calendar</a>
+  <p data-ar="السبت 27 مارس 2027، من 2:30 م إلى 6:00 م.">Saturday 27 March 2027, 2:30 pm to 6:00 pm.</p>
+  <a class="b" id="ap" href="TEDxNIAYouth-2027.ics" data-ar="تقويم Apple أو Outlook">Apple Calendar or Outlook</a>
+  <a class="b o" id="gc" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=TEDxNIA%20Youth%202027&amp;dates=20270327T113000Z/20270327T150000Z&amp;details=Independent%20TEDx%20event%20at%20Newton%20International%20Academy%2C%20Lusail.%20Registration%20opens%20at%202%3A30%20pm.&amp;location=Newton%20International%20Academy%20Lusail%2C%20Qatar" data-ar="تقويم Google">Google Calendar</a>
   <button class="b o" id="cx" type="button" data-ar="إغلاق">Close</button></div></div>
-<div class="mbar" id="mbar"><span data-ar="28 مارس 2027">28 Mar 2027</span><a class="b jn" href="#join" data-ar="انضم للقائمة">Join the list</a></div>
+<div class="mbar" id="mbar"><span data-ar="27 مارس 2027">27 Mar 2027</span><a class="b jn" href="#join" data-ar="انضم للقائمة">Join the list</a></div>
 
 <script>
 (function(){
-var D=document,$=function(x){return D.getElementById(x)},T=new Date('2027-03-28T09:00:00+03:00'); // EDIT: confirm start time
+var D=document,$=function(x){return D.getElementById(x)},T=new Date('2027-03-27T15:00:00+03:00'); // opening ceremony, 3:00 pm Qatar time
 D.documentElement.classList.add('js');
+(function(){var h=D.documentElement,hr=D.querySelector('.hero');if(!h.classList.contains('intro')||!hr)return;h.style.setProperty('--hh',hr.offsetHeight+'px');var f=function(){h.classList.add('id')};hr.addEventListener('animationend',function(e){if(e.animationName==='kbx')f()});setTimeout(f,6500)})();
+window.pxb=function(){var hr=D.querySelector('.hero'),b=hr&&hr.querySelector('.xb');if(!b||!hr.offsetWidth)return;var hw=hr.offsetWidth,hh=hr.offsetHeight,pt=hw<hh*.9,k=D.documentElement.dir==='rtl'?-1:1,cx,cy,L,u;
+if(pt){var tp=D.querySelector('header').offsetHeight+10,ey=D.querySelector('.hero .ey'),bt=Math.max((ey?ey.offsetTop:300)-10,tp+110);u=(bt-tp)/(4.23*.62);cx=hw/2;cy=(tp+bt)/2;L=8.8*.62*u}
+else{u=hh/7.87;cx=hw/2+2.8*k*u;cy=hh/2;L=8.8*u}
+b.style.setProperty('--xl',cx+'px');b.style.setProperty('--xt',cy+'px');b.style.setProperty('--xs',L+'px')};
+pxb();addEventListener('resize',pxb);
 (D.fonts&&D.fonts.ready?Promise.race([D.fonts.ready,new Promise(function(r){setTimeout(r,1200)})]):Promise.resolve()).then(function(){requestAnimationFrame(function(){D.documentElement.classList.add('ld')})});
 var ENDPOINT=''; // paste your Google Apps Script web app URL here
 var SP=[]; // add speakers: {n:'Name',r:'Role',t:'Talk title',b:'One-line bio'}
 function sc(i){var s=SP[i],a=function(t){return s?'':' data-ar="'+t+'"'};
 return '<article class="c sp rv" style="--d:'+i*.08+'s"><h3'+a('متحدث يُعلن قريبًا')+'>'+(s?s.n:'Speaker to be announced')+'</h3><p class="ro"'+a('الدور')+'>'+(s?s.r:'Role')+'</p><p'+a('عنوان الحديث وسيرة المتحدث قريبًا')+'>'+(s?s.t+'. '+s.b:'Talk title and bio coming soon.')+'</p></article>'}
 $('s1').innerHTML=[0,1,2,3].map(sc).join('');$('s2').innerHTML=[0,1,2,3,4,5].map(sc).join('');
-var ICS='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//TEDxYouthNIA//2027//EN\r\nBEGIN:VEVENT\r\nUID:tedxyouthnia-2027@tedxyouthnia\r\nDTSTAMP:20261111T000000Z\r\nDTSTART;VALUE=DATE:20270328\r\nDTEND;VALUE=DATE:20270329\r\nSUMMARY:TEDxYouth@NIA 2027\r\nLOCATION:Newton International Academy Lusail\\, Lusail\\, Qatar\r\nDESCRIPTION:Start time to be announced.\r\nEND:VEVENT\r\nEND:VCALENDAR',cl=$('cal');
+var ICS='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//TEDxNIAYouth//2027//EN\r\nBEGIN:VEVENT\r\nUID:tedxniayouth-2027@tedxniayouth\r\nDTSTAMP:20261111T000000Z\r\nDTSTART:20270327T113000Z\r\nDTEND:20270327T150000Z\r\nSUMMARY:TEDxNIA Youth 2027\r\nLOCATION:Newton International Academy Lusail\\, Lusail\\, Qatar\r\nDESCRIPTION:Registration opens at 2:30 pm. The programme ends at 6:00 pm.\r\nEND:VEVENT\r\nEND:VCALENDAR',cl=$('cal');
 function co(o){cl.hidden=!o;D.body.classList.toggle('lock',o)}
 $('ics').onclick=function(e){e.preventDefault();co(true)};
+$('ics2').onclick=function(e){e.preventDefault();co(true)};
 $('cx').onclick=function(){co(false)};
-var mb=$('mapbox');function lm(){mb.classList.add('mf');mb.innerHTML='<iframe title="Map showing Newton International Academy, Lusail" src="https://www.google.com/maps?q=Newton%20International%20Academy%20Lusail%2C%20Qatar&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'}
+var mb=$('mapbox');function lm(){mb.classList.add('mf');mb.innerHTML='<iframe title="Map showing Newton International Academy, Lusail" src="https://www.google.com/maps?q=Newton%20International%20Academy%20-%20Lusail&ll=25.389434,51.523871&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'}
 $('mapbtn').onclick=lm;if(/^https?:$/.test(location.protocol)&&!/claude/i.test(location.hostname))lm();cl.onclick=function(e){if(e.target===cl)co(false)};
-$('ap').onclick=function(e){e.preventDefault();var f=function(){location.href=URL.createObjectURL(new Blob([ICS],{type:'text/calendar;charset=utf-8'}))};fetch('TEDxYouthNIA-2027.ics',{method:'HEAD'}).then(function(r){r.ok?location.href='TEDxYouthNIA-2027.ics':f()}).catch(f)};
+$('ap').onclick=function(e){e.preventDefault();var f=function(){location.href=URL.createObjectURL(new Blob([ICS],{type:'text/calendar;charset=utf-8'}))};fetch('TEDxNIAYouth-2027.ics',{method:'HEAD'}).then(function(r){r.ok?location.href='TEDxNIAYouth-2027.ics':f()}).catch(f)};
 function tk(){var d=Math.max(0,T-new Date()),v=[d/864e5,d/36e5%24,d/6e4%60,d/1e3%60];['d','h','m','s'].forEach(function(k,j){$(k).textContent=String(Math.floor(v[j])).padStart(2,'0')})}
 tk();setInterval(tk,1e3);
 var io=new IntersectionObserver(function(a){a.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;e.classList.add('in');io.unobserve(e);
@@ -444,12 +519,12 @@ D.querySelectorAll('.rv,.n').forEach(function(e){io.observe(e)});
 D.querySelectorAll('.c').forEach(function(e){
 e.addEventListener('pointermove',function(v){if(v.pointerType!=='mouse')return;e.style.transition='transform .15s,border-color .3s';var r=e.getBoundingClientRect();e.style.transform='perspective(800px) rotateY('+((v.clientX-r.left)/r.width-.5)*10+'deg) rotateX('+(-((v.clientY-r.top)/r.height-.5)*10)+'deg) translateY(-4px)'});
 e.addEventListener('pointerleave',function(){e.style.transform=''})});
-function sf(){$('pr').style.transform='scaleX('+scrollY/Math.max(1,D.documentElement.scrollHeight-innerHeight)+')';D.documentElement.classList.toggle('sc',scrollY>10)}addEventListener('scroll',sf,{passive:true});sf();
+var sq=0,sc0=null;function sf(){if(sq)return;sq=requestAnimationFrame(function(){sq=0;$('pr').style.transform='scaleX('+scrollY/Math.max(1,D.documentElement.scrollHeight-innerHeight)+')';var on=scrollY>10;if(on!==sc0){sc0=on;D.documentElement.classList.toggle('sc',on)}})}addEventListener('scroll',sf,{passive:true});sf();
 var ar=0,mb2=$('mbar'),ly=scrollY,fv=0;
 new IntersectionObserver(function(e){fv=e[0].isIntersecting;if(fv)mb2.classList.remove('on')}).observe(D.querySelector('footer'));
 addEventListener('scroll',function(){var y=scrollY,d=y-ly;if(Math.abs(d)>6){mb2.classList.toggle('on',d>0&&y>220&&!fv);ly=y}},{passive:true});
 function L(a){ar=a;D.documentElement.lang=a?'ar':'en';D.documentElement.dir=a?'rtl':'ltr';
-D.querySelectorAll('[data-ar]').forEach(function(e){if(!e.dataset.en)e.dataset.en=e.innerHTML;e.innerHTML=a?e.dataset.ar:e.dataset.en});$('lt').textContent=a?'EN':'عربي';D.querySelectorAll('[data-arp]').forEach(function(e){if(!e.dataset.enp)e.dataset.enp=e.placeholder;e.placeholder=a?e.dataset.arp:e.dataset.enp});if(window.rs)rs(1)}
+D.querySelectorAll('[data-ar]').forEach(function(e){if(!e.dataset.en)e.dataset.en=e.innerHTML;e.innerHTML=a?e.dataset.ar:e.dataset.en});$('lt').textContent=a?'EN':'عربي';D.querySelectorAll('[data-arp]').forEach(function(e){if(!e.dataset.enp)e.dataset.enp=e.placeholder;e.placeholder=a?e.dataset.arp:e.dataset.enp});if(window.rs)rs(1);if(window.pxb)pxb()}
 var bz=0;
 $('lt').onclick=function(){if(bz)return;var a=!ar;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){L(a);return}
@@ -482,53 +557,74 @@ $('sub').onclick=sb;[$('nm'),$('sc'),$('em')].forEach(function(i){i.onkeydown=fu
 function go(){var k=(location.hash||'#home').slice(1);if(!$('pg-'+k))k='home';
 D.querySelectorAll('.pg').forEach(function(e){e.classList.toggle('on',e.id==='pg-'+k)});
 D.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+k)});
-D.documentElement.style.scrollBehavior='auto';scrollTo(0,0);D.documentElement.style.scrollBehavior='';if(window.rs)rs()}
+D.documentElement.style.scrollBehavior='auto';scrollTo(0,0);D.documentElement.style.scrollBehavior='';if(window.rs)rs();if(window.pxb)pxb()}
 addEventListener('hashchange',go);go();
 })();
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-(function(){
+window.init3D=function(){
 var D=document,c=D.getElementById('gl'),hero=c.parentNode,R;
 if(!window.THREE)return;
-try{R=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:innerWidth>700})}catch(e){return}
+try{R=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true})}catch(e){return}
 var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-R.setPixelRatio(Math.min(devicePixelRatio||1,innerWidth<700?1.25:1.75));
+R.setPixelRatio(Math.min(devicePixelRatio||1,2));
+function cv(n,draw){var v=D.createElement('canvas');v.width=v.height=n;draw(v.getContext('2d'));return new THREE.CanvasTexture(v)}
+function disc(x,cx,cy,r0,r1,stops){var f=x.createRadialGradient(cx,cy,r0,cx,cy,r1);stops.forEach(function(q){f.addColorStop(q[0],q[1])});x.fillStyle=f;x.beginPath();x.arc(128,128,128,0,6.2832);x.fill()}
+var matcap=cv(256,function(x){x.fillStyle='#5e0a05';x.fillRect(0,0,256,256);
+disc(x,100,88,0,178,[[0,'#ff9280'],[.22,'#ff4a35'],[.55,'#e62b1e'],[.82,'#a5140b'],[1,'#560904']]);
+disc(x,128,128,92,128,[[0,'rgba(255,150,130,0)'],[1,'rgba(255,150,130,.6)']]);
+disc(x,86,70,0,36,[[0,'rgba(255,255,255,.95)'],[1,'rgba(255,255,255,0)']])});
+function xyTex(draw){var t=cv(256,draw);t.repeat.set(.2,.2);t.offset.set(.5,.5);return t}
+var shade=xyTex(function(x){var f=x.createLinearGradient(40,30,216,226);f.addColorStop(0,'#ffffff');f.addColorStop(.5,'#eeeeee');f.addColorStop(1,'#b9b9b9');x.fillStyle=f;x.fillRect(0,0,256,256)}),
+gloss=xyTex(function(x){var f=x.createLinearGradient(30,20,226,236);f.addColorStop(.2,'rgba(255,255,255,0)');f.addColorStop(.36,'rgba(255,255,255,.22)');f.addColorStop(.5,'rgba(255,255,255,0)');x.fillStyle=f;x.fillRect(0,0,256,256)}),
+halo=cv(256,function(x){disc(x,128,128,0,128,[[0,'rgba(230,43,30,.85)'],[.45,'rgba(230,43,30,.28)'],[1,'rgba(230,43,30,0)']])});
+var pts=[],hl=2.25,hw=.33,an=.62;[an,-an].forEach(function(q){var ux=Math.sin(q),uy=Math.cos(q),nx=uy,ny=-ux;[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(function(m){pts.push([ux*hl*m[0]+nx*hw*m[1],uy*hl*m[0]+ny*hw*m[1]])})});
+pts.push([0,hw/Math.sin(an)],[0,-hw/Math.sin(an)],[hw/Math.cos(an),0],[-hw/Math.cos(an),0]);
+pts.sort(function(p,q){return Math.atan2(p[1],p[0])-Math.atan2(q[1],q[0])});
+var shp=new THREE.Shape();pts.forEach(function(p,i){shp[i?'lineTo':'moveTo'](p[0],p[1])});shp.closePath();
 var S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,100),root=new THREE.Group(),g=new THREE.Group(),orb=new THREE.Group(),
-mat=new THREE.MeshStandardMaterial({color:0xe62b1e,metalness:.4,roughness:.3,emissive:0x330600}),
-edge=new THREE.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.3}),
-geo=new THREE.BoxGeometry(.85,4.6,.85),a=new THREE.Mesh(geo,mat),b=new THREE.Mesh(geo,mat);
-[a,b].forEach(function(m){m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),edge));g.add(m)});
-var ico=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(3.1,1)),new THREE.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.16}));
+face=new THREE.MeshMatcapMaterial({matcap:matcap,map:shade}),side=new THREE.MeshMatcapMaterial({matcap:matcap,color:0xdddddd}),
+geo=new THREE.ExtrudeGeometry(shp,{depth:.46,bevelEnabled:true,bevelThickness:.16,bevelSize:.1,bevelSegments:5});
+geo.center();g.add(new THREE.Mesh(geo,[face,side]));
+var shine=new THREE.Mesh(new THREE.ShapeGeometry(shp),new THREE.MeshBasicMaterial({map:gloss,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));shine.position.z=.4;g.add(shine);
+var aura=new THREE.Sprite(new THREE.SpriteMaterial({map:halo,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,opacity:.55}));aura.scale.set(8,8,1);aura.position.z=-1.6;root.add(aura);
+var ico=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(3.3,1)),new THREE.LineBasicMaterial({color:0x4a2320,depthWrite:false}));ico.renderOrder=-1;
 g.add(ico);
-orb.add(new THREE.Mesh(new THREE.TorusGeometry(3.9,.012,8,200),new THREE.MeshBasicMaterial({color:0xe62b1e})));
+orb.add(new THREE.Mesh(new THREE.TorusGeometry(3.9,.022,10,220),new THREE.MeshBasicMaterial({color:0xe62b1e})));
 var sat=new THREE.Mesh(new THREE.SphereGeometry(.17,24,24),new THREE.MeshBasicMaterial({color:0xffffff}));sat.position.x=3.9;orb.add(sat);orb.rotation.set(1.15,.4,0);
 var n=innerWidth<700?160:720,p=new Float32Array(n*3),i;for(i=0;i<n*3;i++)p[i]=(Math.random()-.5)*22;
 var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(p,3));
 var P=new THREE.Points(pg,new THREE.PointsMaterial({color:0xffffff,size:.05,transparent:true,opacity:.65}));
-var L1=new THREE.PointLight(0xffffff,1.3);L1.position.set(5,5,8);var L2=new THREE.PointLight(0xff2b06,2.4,22);
-root.add(g,orb);S.add(root,P,new THREE.AmbientLight(0xffffff,.5),L1,L2);
-window.rs=function(soft){var W=c.clientWidth,H=c.clientHeight;if(!W||!H)return;var pt=W<H*.9,k=D.documentElement.dir==='rtl'?-1:1;
-if(!soft)R.setSize(W,H,false);cam.aspect=W/H;cam.position.z=pt?16:9.5;
-if(pt){var up=13.255/H,tp=D.querySelector('header').offsetHeight+10,ey=D.querySelector('.hero .ey'),bt=Math.max((ey?ey.offsetTop:300)-10,tp+110);root.position.set(0,(H/2-(tp+bt)/2)*up,0);root.scale.setScalar(Math.min(.9,Math.max(.4,(bt-tp)*up/4.5)))}
-else{root.position.set(2.8*k,0,0);root.scale.setScalar(1)}cam.updateProjectionMatrix();R.render(S,cam)};
+root.add(g,orb);S.add(root,P);
+var lw0=0,lh0=0;
+window.rs=function(soft){var hw=hero.offsetWidth,hh=hero.offsetHeight;if(!hw||!hh)return;var pt=hw<hh*.9,k=D.documentElement.dir==='rtl'?-1:1,H,W;
+if(pt){var tp=D.querySelector('header').offsetHeight+10,ey=D.querySelector('.hero .ey'),bt=Math.max((ey?ey.offsetTop:300)-10,tp+110);H=bt+70;c.style.height=H+'px';W=c.clientWidth;
+var s0=.62,pxu=(bt-tp)/(4.23*s0);cam.fov=2*Math.atan(H/pxu/2/16)*57.2958;cam.position.z=16;root.position.set(0,(H/2-(tp+bt)/2)/pxu,0);root.scale.setScalar(s0)}
+else{c.style.height='';W=c.clientWidth;H=c.clientHeight;cam.fov=2*Math.atan(7.87/2/20.2)*57.2958;cam.position.z=20.2;root.position.set(2.8*k,0,0);root.scale.setScalar(1)}
+if(!soft||W!==lw0||H!==lh0){R.setSize(W,H,false);lw0=W;lh0=H}cam.aspect=W/H;cam.updateProjectionMatrix();R.render(S,cam)};
 var tx=0,ty=0,mx=0,my=0,vis=true,t0=performance.now(),sp=RM?.3:1,xt=-1,xd=1;window.fx=function(d){xt=performance.now();xd=d};
 hero.addEventListener('pointermove',function(e){tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
 new IntersectionObserver(function(e){vis=e[0].isIntersecting;hero.classList.toggle('off',!vis)}).observe(hero);
-hero.classList.add('gl');rs();if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){rs()});var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;rs()}});
-var fc=0,fs=0;
+var HO=!!hero.querySelector('.xb');hero.classList.add('gl');rs();if(HO){c.style.opacity='0';var xa=hero.querySelector('.xb'),dn=0,go3=function(){if(dn++)return;c.style.transition='opacity .6s';c.style.opacity='1';hero.classList.add('h3');t0=performance.now();if(!RM)fx(1)};
+var ra=xa.getAnimations?xa.getAnimations().filter(function(a){return a.playState==='running'||a.playState==='pending'}):[];
+if(ra.length)Promise.all(ra.map(function(a){return a.finished})).then(function(){setTimeout(go3,150)},go3);else go3();setTimeout(go3,5500)}if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){rs()});var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;rs()}});
+var fc=0,fs=0,MB=innerWidth<860,lr=0;
 (function f(now){requestAnimationFrame(f);if(!vis||D.hidden)return;
-if(fs>=0){fc++;if(!fs)fs=now;else if(now-fs>2500){if(fc<100&&R.getPixelRatio()>1){R.setPixelRatio(1);rs()}fs=-1}}
-var t=(now-t0)*sp,k=RM?1:1-Math.pow(1-Math.min((now-t0)/1600,1),4),z=Math.max(k,.001);
+if(MB&&now-lr<30)return;lr=now;
+if(fs>=0){fc++;if(!fs)fs=now;else if(now-fs>2500){if(fc<(MB?55:100)&&R.getPixelRatio()>1.25){R.setPixelRatio(1.25);rs()}fs=-1}}
+var t=(now-t0)*sp,k=(RM||HO)?1:1-Math.pow(1-Math.min((now-t0)/1600,1),4),z=Math.max(k,.001);
 mx+=(tx-mx)*.05;my+=(ty-my)*.05;var q=0,pu=0;if(xt>0){var u=(now-xt)/1300;if(u<1){q=(u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2)*6.2832*xd;pu=Math.sin(Math.PI*u)}else xt=-1}
-g.scale.setScalar(z*(1+.3*pu));orb.scale.setScalar(z*(1+.15*pu));mat.emissive.setRGB(.2+.7*pu,.024+.12*pu,.02*pu);
-g.rotation.y=(1-k)*3+t*.0005+mx*1.1+q;g.rotation.x=my*.6+Math.sin(t*.0007)*.18;
-var w=Math.sin(t*.001)*.06;a.rotation.z=.62+w;b.rotation.z=-.62-w;
+g.scale.setScalar(z*(1+.3*pu));orb.scale.setScalar(z*(1+.15*pu));face.color.setRGB(1+.6*pu,1+.3*pu,1+.25*pu);side.color.setRGB(.87+.5*pu,.87+.25*pu,.87+.2*pu);
+g.rotation.y=(1-k)*3+Math.sin(t*.00065)*.55+mx*1.1+q;g.rotation.x=my*.6+Math.sin(t*.0009)*.13;g.rotation.z=Math.sin(t*.0011)*.035;
 ico.rotation.y=-t*.0003-q*.5;ico.rotation.x=t*.0002;orb.rotation.z=t*.0009+q*1.5;
-L2.position.set(Math.cos(t*.0012)*6,Math.sin(t*.0009)*4,4);
 P.rotation.y=t*.00004+scrollY*.0003;P.rotation.x=scrollY*.0002;
 R.render(S,cam)})(performance.now());
-})();
+};
+(function(){var U='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js',C=navigator.connection;if(C&&C.saveData)return;if(navigator.deviceMemory&&navigator.deviceMemory<=2)return;
+function go(){var e=document.createElement('script');e.src=U;e.async=true;e.onload=function(){try{window.init3D()}catch(x){}};document.head.appendChild(e)}
+function idle(){(window.requestIdleCallback||function(f){setTimeout(f,200)})(go,{timeout:1500})}
+function arm(){var hr=document.querySelector('.hero');if(document.documentElement.classList.contains('intro')&&hr){var pl=document.createElement('link');pl.rel='preload';pl.as='script';pl.href=U;document.head.appendChild(pl);var d=0,f=function(){if(d++)return;setTimeout(idle,400)};hr.addEventListener('animationend',function(e){if(e.animationName==='kbx')f()});setTimeout(f,7000)}else setTimeout(idle,600)}
+if(document.readyState==='complete')arm();else addEventListener('load',arm)})();
 </script>
 </body>
 </html>
