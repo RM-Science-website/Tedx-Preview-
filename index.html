@@ -277,6 +277,9 @@ h2,.hero .tag{text-wrap:balance}
 #join br{display:none}
 #join input{max-width:none;margin:0}
 #join #sub{width:100%}
+.sp.has{justify-content:flex-start;padding-top:200px}.sp.has::before{display:none}
+.sp .ph{position:absolute;top:26px;inset-inline-start:30px;width:150px;height:150px;border-radius:50%;object-fit:cover;border:2px solid var(--r);z-index:1}
+.sp .tt{color:#fff;font-weight:800}
 footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
 </style>
 <script>var h=document.documentElement,hs=location.hash;h.className='js'+((!hs||hs==='#home')&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)?' intro':'');setTimeout(function(){h.classList.add('ld')},2500);if(/debug/.test(location.search))addEventListener('error',function(e){var d=document.createElement('pre');d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;font:12px monospace;padding:6px;margin:0;max-height:40vh;overflow:auto';d.textContent=e.message+' @'+e.lineno;document.body.appendChild(d)})</script>
@@ -515,9 +518,12 @@ b.style.setProperty('--xl',cx+'px');b.style.setProperty('--xt',cy+'px');b.style.
 pxb();addEventListener('resize',pxb);
 (D.fonts&&D.fonts.ready?Promise.race([D.fonts.ready,new Promise(function(r){setTimeout(r,1200)})]):Promise.resolve()).then(function(){requestAnimationFrame(function(){D.documentElement.classList.add('ld')})});
 var ENDPOINT='https://script.google.com/macros/s/AKfycbwA_4Uye5tBv6c1tqa0rJ2eB78d2xC6haX7I26PxFhpnUj99BbnoFWR2GgcX4ZOG63s/exec'; // Google Apps Script web app that saves sign-ups
-var SP=[]; // add speakers: {n:'Name',r:'Role',t:'Talk title',b:'One-line bio'}
+var SP=[ // add speakers: {n:'Name',r:'Role',t:'Talk title (optional)',p:'photo.jpg',b:['Paragraph','Paragraph']}
+{n:'Jonathan',r:'Athlete + Student',p:'speaker-jonathan.jpg',b:['Jonathan is a 17-year-old Year 13 student with a passion for athletics, fitness and personal growth. At sixteen, he won a Diamond League 4 × 100-metre relay race, a remarkable achievement that emerged from an unexpected journey of self-discovery. He enjoys challenging himself, exploring new opportunities and questioning conventional definitions of success. Through his TEDxNIA Youth talk, he hopes to encourage others to look beyond societal expectations and even their own expectations of themselves, to embrace uncertainty and remain open to what they might discover along the way.']},
+{n:'Lameen',r:'Student and Leader',p:'speaker-lameen.jpg',b:['Lameen is a student with a message for personal growth and exploring new perspectives. With interests ranging from debating and public speaking to calisthenics and creative bodyweight movement, he is still discovering new ways to grow. Through these experiences, he has developed an appreciation for consistency, self-improvement and the value of pursuing progress on his own terms.','As a speaker, Lameen hopes to inspire others to pursue their ambitions without losing sight of what makes the journey meaningful. He believes that while achieving our goals is important, the experiences, challenges and lessons along the way are just as valuable in shaping who we become. Ultimately, he hopes to encourage audiences not only to set meaningful goals, but to find fulfilment in the journey towards achieving them.']}];
 function sc(i){var s=SP[i],a=function(t){return s?'':' data-ar="'+t+'"'};
-return '<article class="c sp rv" style="--d:'+i*.08+'s"><h3'+a('متحدث يُعلن قريبًا')+'>'+(s?s.n:'Speaker to be announced')+'</h3><p class="ro"'+a('الدور')+'>'+(s?s.r:'Role')+'</p><p'+a('عنوان الحديث وسيرة المتحدث قريبًا')+'>'+(s?s.t+'. '+s.b:'Talk title and bio coming soon.')+'</p></article>'}
+if(s)return '<article class="c sp has rv" style="--d:'+i*.08+'s"><img class="ph" src="'+s.p+'" alt="'+s.n+'" width="150" height="150" loading="lazy"><h3>'+s.n+'</h3><p class="ro">'+s.r+'</p>'+(s.t?'<p class="tt">'+s.t+'</p>':'')+s.b.map(function(x){return '<p>'+x+'</p>'}).join('')+'</article>';
+return '<article class="c sp rv" style="--d:'+i*.08+'s"><h3'+a('متحدث يُعلن قريبًا')+'>Speaker to be announced</h3><p class="ro"'+a('الدور')+'>Role</p><p'+a('عنوان الحديث وسيرة المتحدث قريبًا')+'>Talk title and bio coming soon.</p></article>'}
 $('s1').innerHTML=[0,1,2,3].map(sc).join('');$('s2').innerHTML=[0,1,2,3,4,5].map(sc).join('');
 var ICS='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//TEDxNIAYouth//2027//EN\r\nBEGIN:VEVENT\r\nUID:tedxniayouth-2027@tedxniayouth\r\nDTSTAMP:20261111T000000Z\r\nDTSTART:20270327T113000Z\r\nDTEND:20270327T150000Z\r\nSUMMARY:TEDxNIA Youth 2027\r\nLOCATION:Newton International Academy Lusail\\, Lusail\\, Qatar\r\nDESCRIPTION:Registration opens at 2:30 pm. The programme ends at 6:00 pm.\r\nEND:VEVENT\r\nEND:VCALENDAR',cl=$('cal');
 function co(o){cl.hidden=!o;D.body.classList.toggle('lock',o)}
