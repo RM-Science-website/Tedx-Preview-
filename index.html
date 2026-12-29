@@ -514,7 +514,7 @@ else{u=hh/7.87;cx=hw/2+2.8*k*u;cy=hh/2;L=8.8*u}
 b.style.setProperty('--xl',cx+'px');b.style.setProperty('--xt',cy+'px');b.style.setProperty('--xs',L+'px')};
 pxb();addEventListener('resize',pxb);
 (D.fonts&&D.fonts.ready?Promise.race([D.fonts.ready,new Promise(function(r){setTimeout(r,1200)})]):Promise.resolve()).then(function(){requestAnimationFrame(function(){D.documentElement.classList.add('ld')})});
-var ENDPOINT=''; // paste your Google Apps Script web app URL here
+var ENDPOINT='https://script.google.com/macros/s/AKfycbwA_4Uye5tBv6c1tqa0rJ2eB78d2xC6haX7I26PxFhpnUj99BbnoFWR2GgcX4ZOG63s/exec'; // Google Apps Script web app that saves sign-ups
 var SP=[]; // add speakers: {n:'Name',r:'Role',t:'Talk title',b:'One-line bio'}
 function sc(i){var s=SP[i],a=function(t){return s?'':' data-ar="'+t+'"'};
 return '<article class="c sp rv" style="--d:'+i*.08+'s"><h3'+a('متحدث يُعلن قريبًا')+'>'+(s?s.n:'Speaker to be announced')+'</h3><p class="ro"'+a('الدور')+'>'+(s?s.r:'Role')+'</p><p'+a('عنوان الحديث وسيرة المتحدث قريبًا')+'>'+(s?s.t+'. '+s.b:'Talk title and bio coming soon.')+'</p></article>'}
