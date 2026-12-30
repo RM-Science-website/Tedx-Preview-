@@ -293,6 +293,13 @@ h2,.hero .tag{text-wrap:balance}
 .mq b{color:var(--r);font-size:clamp(30px,5.5vw,64px);font-weight:900;line-height:1}
 @keyframes mq{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.mq>div{animation:none}}
+.mq>div{will-change:transform}
+.bd>#ics{background:#fff;color:#000}
+.bd>#ics small{color:var(--r);opacity:1}
+.bd>#ics>*{transition:color .3s}
+.bd>#ics:hover,.bd>#ics:focus-visible{color:#fff}
+@media(hover:none){.bd>#ics:hover{color:#000}}
+.hero{touch-action:pan-y}
 footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
 </style>
 <script>var h=document.documentElement,hs=location.hash;h.className='js'+((!hs||hs==='#home')&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)?' intro':'');setTimeout(function(){h.classList.add('ld')},2500);if(/debug/.test(location.search))addEventListener('error',function(e){var d=document.createElement('pre');d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;font:12px monospace;padding:6px;margin:0;max-height:40vh;overflow:auto';d.textContent=e.message+' @'+e.lineno;document.body.appendChild(d)})</script>
@@ -304,13 +311,13 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
 <div class="fe" id="fe" aria-hidden="true"></div>
 <div class="sk" id="sk" aria-hidden="true"></div>
 <header>
-  <a class="logo" href="#home" aria-label="TEDxNIA Youth home">TED<b>x</b><span>NIA Youth</span></a>
+  <a class="logo" href="#home" aria-label="TEDxNIA Youth home" data-ara="الصفحة الرئيسية لـ TEDxNIA Youth">TED<b>x</b><span>NIA Youth</span></a>
   <nav id="nv">
     <a href="#home" data-ar="الرئيسية">Home</a><a href="#about" data-ar="عن الحدث">About</a><a href="#speakers" data-ar="المتحدثون">Speakers</a><a href="#schedule" data-ar="الجدول">Schedule</a><a href="#venue" data-ar="المكان">Venue</a>
   </nav>
   <a class="b hc jn" href="#join" data-ar="انضم للقائمة">Join the list</a>
   <button class="b o" id="lt" type="button">عربي</button>
-  <button class="b o" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nv"><i></i><i></i><i></i></button>
+  <button class="b o" id="mb" type="button" aria-label="Menu" data-ara="القائمة" aria-expanded="false" aria-controls="nv"><i></i><i></i><i></i></button>
 </header>
 
 <!-- HOME -->
@@ -323,7 +330,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
     <h1><span class="ln"><span>TED<em>x</em></span></span><span class="ln"><span style="--x:.14s;font-size:.52em;letter-spacing:-.02em">NIA Youth</span></span></h1>
     <p class="tag fd" data-ar="أفكار تستحق الانتشار، من قلب الخليج.">Ideas worth <em>spreading</em>, from the heart of the Gulf.</p>
     <p class="fd" style="font-weight:800" data-ar="السبت 27 مارس 2027 · أكاديمية نيوتن الدولية، لوسيل، قطر">Saturday 27 March 2027 · NIA Lusail, Qatar</p>
-    <div class="cd fd" role="timer" aria-label="Countdown to 27 March 2027">
+    <div class="cd fd" role="timer" aria-label="Countdown to 27 March 2027" data-ara="العد التنازلي إلى 27 مارس 2027">
       <div><strong id="d">00</strong><small data-ar="أيام">Days</small></div><div><strong id="h">00</strong><small data-ar="ساعات">Hours</small></div><div><strong id="m">00</strong><small data-ar="دقائق">Min</small></div><div><strong id="s">00</strong><small data-ar="ثوانٍ">Sec</small></div>
     </div>
     <div class="row fd"><a class="b" href="#speakers" data-ar="تعرّف على المتحدثين">Meet the speakers</a><a class="b o jn" href="#join" data-ar="انضم للقائمة">Join the list</a></div>
@@ -391,7 +398,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
       <dl class="dl rv">
         <div><dt data-ar="التاريخ">Date</dt><dd data-ar="السبت 27 مارس 2027">Saturday, 27 March 2027</dd></div>
         <div><dt data-ar="الموقع">Location</dt><dd data-ar="لوسيل، قطر">Lusail, Qatar</dd></div>
-        <div><dt data-ar="المكان">Venue</dt><dd data-ar="أكاديمية نيوتن الدولية، لوسيل، قبالة محطة مترو مارينا سنترال.">Newton International Academy, Lusail, opposite Marina Central metro station.</dd></div>
+        <div><dt data-ar="المكان">Venue</dt><dd data-ar="أكاديمية نيوتن الدولية، لوسيل.">Newton International Academy, Lusail.</dd></div>
       </dl>
       <div class="row"><a class="b" href="#venue" data-ar="تفاصيل المكان">Venue details</a><a class="b o" href="#schedule" data-ar="شاهد الجدول">See the schedule</a></div>
     </div>
@@ -499,9 +506,9 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
     <div id="join">
       <h3 data-ar="ابقَ على اطلاع">Stay in the loop</h3>
       <p class="m" style="margin-bottom:14px;color:#aaa" data-ar="نراسلك فقط بأخبار TEDxNIA Youth. نطلب اسمك ومدرستك لنعرف من هو على قائمتنا.">We only email you about TEDxNIA Youth. We ask for your name and school so we know who is on our list.</p>
-      <input id="nm" type="text" placeholder="Full name" data-arp="الاسم الكامل" aria-label="Full name" autocomplete="name" maxlength="80"><br>
-      <input id="sc" type="text" placeholder="School" data-arp="المدرسة" aria-label="School" autocomplete="organization" maxlength="80"><br>
-      <input id="em" type="email" placeholder="Email" data-arp="البريد الإلكتروني" aria-label="Email" autocomplete="email" inputmode="email" maxlength="120"><br>
+      <input id="nm" type="text" placeholder="Full name" data-arp="الاسم الكامل" aria-label="Full name" data-ara="الاسم الكامل" autocomplete="name" maxlength="80"><br>
+      <input id="sc" type="text" placeholder="School" data-arp="المدرسة" aria-label="School" data-ara="المدرسة" autocomplete="organization" maxlength="80"><br>
+      <input id="em" type="email" placeholder="Email" data-arp="البريد الإلكتروني" aria-label="Email" data-ara="البريد الإلكتروني" autocomplete="email" inputmode="email" maxlength="120"><br>
       <input id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;width:1px;height:1px;min-height:0;margin:0;padding:0;border:0;overflow:hidden;opacity:0;pointer-events:none">
       <button class="b" id="sub" type="button" data-ar="اشترك">Subscribe</button>
       <p id="ok" role="status" hidden></p>
@@ -517,7 +524,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
     <p class="dis" data-ar="يُقام حدث TEDx المستقل هذا برخصة من TED.">This independent TEDx event is operated under license from TED.</p>
   </div>
 </footer>
-<div class="cal" id="cal" hidden role="dialog" aria-modal="true" aria-label="Add to calendar"><div class="cb">
+<div class="cal" id="cal" hidden role="dialog" aria-modal="true" aria-label="Add to calendar" data-ara="أضف إلى التقويم"><div class="cb">
   <h3 data-ar="أضف إلى التقويم">Add to calendar</h3>
   <p data-ar="السبت 27 مارس 2027، من 2:30 م إلى 6:00 م.">Saturday 27 March 2027, 2:30 pm to 6:00 pm.</p>
   <a class="b" id="ap" href="TEDxNIAYouth-2027.ics" data-ar="تقويم Apple أو Outlook">Apple Calendar or Outlook</a>
@@ -538,10 +545,11 @@ pxb();addEventListener('resize',pxb);
 (D.fonts&&D.fonts.ready?Promise.race([D.fonts.ready,new Promise(function(r){setTimeout(r,1200)})]):Promise.resolve()).then(function(){requestAnimationFrame(function(){D.documentElement.classList.add('ld')})});
 var ENDPOINT='https://script.google.com/macros/s/AKfycbwA_4Uye5tBv6c1tqa0rJ2eB78d2xC6haX7I26PxFhpnUj99BbnoFWR2GgcX4ZOG63s/exec'; // Google Apps Script web app that saves sign-ups
 var SP=[ // add speakers: {n:'Name',r:'Role',t:'Talk title (optional)',p:'photo.jpg',b:['Paragraph','Paragraph']}
-{n:'Jonathan',r:'Athlete + Student',p:'speaker-jonathan.jpg',b:['Jonathan is a 17-year-old Year 13 student with a passion for athletics, fitness and personal growth. At sixteen, he won a Diamond League 4 × 100-metre relay race, a remarkable achievement that emerged from an unexpected journey of self-discovery. He enjoys challenging himself, exploring new opportunities and questioning conventional definitions of success. Through his TEDxNIA Youth talk, he hopes to encourage others to look beyond societal expectations and even their own expectations of themselves, to embrace uncertainty and remain open to what they might discover along the way.']},
-{n:'Lameen',r:'Student and Leader',p:'speaker-lameen.jpg',b:['Lameen is a student with a message for personal growth and exploring new perspectives. With interests ranging from debating and public speaking to calisthenics and creative bodyweight movement, he is still discovering new ways to grow. Through these experiences, he has developed an appreciation for consistency, self-improvement and the value of pursuing progress on his own terms.','As a speaker, Lameen hopes to inspire others to pursue their ambitions without losing sight of what makes the journey meaningful. He believes that while achieving our goals is important, the experiences, challenges and lessons along the way are just as valuable in shaping who we become. Ultimately, he hopes to encourage audiences not only to set meaningful goals, but to find fulfilment in the journey towards achieving them.']}];
+{n:'Jonathan',r:'Athlete + Student',a:{n:'جوناثان',r:'رياضي وطالب',b:['جوناثان طالب في السنة الثالثة عشرة يبلغ من العمر 17 عامًا، شغوف بألعاب القوى واللياقة البدنية والنمو الشخصي. في السادسة عشرة فاز بسباق تتابع 4 × 100 متر في الدوري الماسي، وهو إنجاز لافت جاء ثمرةً لرحلة غير متوقعة في اكتشاف الذات. يحب أن يتحدى نفسه ويستكشف فرصًا جديدة ويتساءل عن التعريفات التقليدية للنجاح. ومن خلال حديثه في TEDxNIA Youth، يأمل أن يشجع الآخرين على النظر أبعد من توقعات المجتمع، بل وأبعد من توقعاتهم لأنفسهم، وأن يتقبلوا المجهول ويبقوا منفتحين على ما قد يكتشفونه في الطريق.']},p:'speaker-jonathan.jpg',b:['Jonathan is a 17-year-old Year 13 student with a passion for athletics, fitness and personal growth. At sixteen, he won a Diamond League 4 × 100-metre relay race, a remarkable achievement that emerged from an unexpected journey of self-discovery. He enjoys challenging himself, exploring new opportunities and questioning conventional definitions of success. Through his TEDxNIA Youth talk, he hopes to encourage others to look beyond societal expectations and even their own expectations of themselves, to embrace uncertainty and remain open to what they might discover along the way.']},
+{n:'Lameen',r:'Student and Leader',a:{n:'لامين',r:'طالب وقائد',b:['لامين طالب يحمل رسالة عن النمو الشخصي واستكشاف وجهات نظر جديدة. تتنوع اهتماماته من المناظرة والخطابة إلى تمارين وزن الجسم والحركة الإبداعية، ولا يزال يكتشف طرقًا جديدة للنمو. ومن خلال هذه التجارب، تعلّم تقدير الاستمرارية وتطوير الذات وقيمة السعي إلى التقدم بطريقته الخاصة.','بصفته متحدثًا، يأمل لامين أن يلهم الآخرين لملاحقة طموحاتهم دون أن يغيب عنهم ما يجعل الرحلة ذات معنى. فهو يؤمن بأن تحقيق أهدافنا مهم، لكن التجارب والتحديات والدروس التي نمر بها في الطريق لا تقل قيمة في تشكيل من نصبح. وفي النهاية، يأمل أن يشجع الجمهور ليس فقط على وضع أهداف ذات معنى، بل على إيجاد الرضا في الرحلة نحو تحقيقها.']},p:'speaker-lameen.jpg',b:['Lameen is a student with a message for personal growth and exploring new perspectives. With interests ranging from debating and public speaking to calisthenics and creative bodyweight movement, he is still discovering new ways to grow. Through these experiences, he has developed an appreciation for consistency, self-improvement and the value of pursuing progress on his own terms.','As a speaker, Lameen hopes to inspire others to pursue their ambitions without losing sight of what makes the journey meaningful. He believes that while achieving our goals is important, the experiences, challenges and lessons along the way are just as valuable in shaping who we become. Ultimately, he hopes to encourage audiences not only to set meaningful goals, but to find fulfilment in the journey towards achieving them.']}];
 function sc(i){var s=SP[i],a=function(t){return s?'':' data-ar="'+t+'"'};
-if(s)return '<article class="c sp has rv" style="--d:'+i*.08+'s"><img class="ph" src="'+s.p+'" alt="'+s.n+'" width="480" height="480" loading="lazy"><div class="bx"><h3>'+s.n+'</h3><p class="ro">'+s.r+'</p>'+(s.t?'<p class="tt">'+s.t+'</p>':'')+'<div class="bio">'+s.b.map(function(x){return '<p>'+x+'</p>'}).join('')+'</div><button class="mr" type="button" aria-expanded="false"><span class="m1" data-ar="اقرأ المزيد">Read more</span><span class="m2" data-ar="عرض أقل">Show less</span></button></div></article>';
+if(s){var A=s.a||{},q=function(t){return t?' data-ar="'+t.replace(/"/g,'&quot;')+'"':''};
+return '<article class="c sp has rv" style="--d:'+i*.08+'s"><img class="ph" src="'+s.p+'" alt="'+s.n+'" width="480" height="480" loading="lazy" decoding="async"><div class="bx"><h3'+q(A.n)+'>'+s.n+'</h3><p class="ro"'+q(A.r)+'>'+s.r+'</p>'+(s.t?'<p class="tt"'+q(A.t)+'>'+s.t+'</p>':'')+'<div class="bio">'+s.b.map(function(x,j){return '<p'+q((A.b||[])[j])+'>'+x+'</p>'}).join('')+'</div><button class="mr" type="button" aria-expanded="false"><span class="m1" data-ar="اقرأ المزيد">Read more</span><span class="m2" data-ar="عرض أقل">Show less</span></button></div></article>'}
 return '<article class="c sp rv" style="--d:'+i*.08+'s"><h3'+a('متحدث يُعلن قريبًا')+'>Speaker to be announced</h3><p class="ro"'+a('الدور')+'>Role</p><p'+a('عنوان الحديث وسيرة المتحدث قريبًا')+'>Talk title and bio coming soon.</p></article>'}
 $('s1').innerHTML=[0,1,2,3].map(sc).join('');$('s2').innerHTML=[0,1,2,3,4,5].map(sc).join('');
 D.querySelectorAll('.mr').forEach(function(b){b.onclick=function(){var c=b.closest('.sp'),o=c.classList.toggle('open');b.setAttribute('aria-expanded',o)}});
@@ -550,8 +558,8 @@ function co(o){cl.hidden=!o;D.body.classList.toggle('lock',o)}
 $('ics').onclick=function(e){e.preventDefault();co(true)};
 $('ics2').onclick=function(e){e.preventDefault();co(true)};
 $('cx').onclick=function(){co(false)};
-var mb=$('mapbox');function lm(){mb.classList.add('mf');mb.innerHTML='<iframe title="Map showing Newton International Academy, Lusail" src="https://www.google.com/maps?q=Newton%20International%20Academy%20-%20Lusail&ll=25.389434,51.523871&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'}
-$('mapbtn').onclick=lm;if(/^https?:$/.test(location.protocol)&&!/claude/i.test(location.hostname))lm();cl.onclick=function(e){if(e.target===cl)co(false)};
+var mb=$('mapbox');function lm(){if(mb.classList.contains('mf'))return;mb.classList.add('mf');mb.innerHTML='<iframe title="Map showing Newton International Academy, Lusail" src="https://www.google.com/maps?q=Newton%20International%20Academy%20-%20Lusail&ll=25.389434,51.523871&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'}
+$('mapbtn').onclick=lm;cl.onclick=function(e){if(e.target===cl)co(false)};
 $('ap').onclick=function(e){e.preventDefault();var f=function(){location.href=URL.createObjectURL(new Blob([ICS],{type:'text/calendar;charset=utf-8'}))};fetch('TEDxNIAYouth-2027.ics',{method:'HEAD'}).then(function(r){r.ok?location.href='TEDxNIAYouth-2027.ics':f()}).catch(f)};
 function tk(){var d=Math.max(0,T-new Date()),v=[d/864e5,d/36e5%24,d/6e4%60,d/1e3%60];['d','h','m','s'].forEach(function(k,j){$(k).textContent=String(Math.floor(v[j])).padStart(2,'0')})}
 tk();setInterval(tk,1e3);
@@ -566,7 +574,7 @@ var ar=0,mb2=$('mbar'),ly=scrollY,fv=0;
 new IntersectionObserver(function(e){fv=e[0].isIntersecting;if(fv)mb2.classList.remove('on')}).observe(D.querySelector('footer'));
 addEventListener('scroll',function(){var y=scrollY,d=y-ly;if(Math.abs(d)>6){mb2.classList.toggle('on',d>0&&y>220&&!fv);ly=y}},{passive:true});
 function L(a){ar=a;D.documentElement.lang=a?'ar':'en';D.documentElement.dir=a?'rtl':'ltr';
-D.querySelectorAll('[data-ar]').forEach(function(e){if(!e.dataset.en)e.dataset.en=e.innerHTML;e.innerHTML=a?e.dataset.ar:e.dataset.en});$('lt').textContent=a?'EN':'عربي';D.querySelectorAll('[data-arp]').forEach(function(e){if(!e.dataset.enp)e.dataset.enp=e.placeholder;e.placeholder=a?e.dataset.arp:e.dataset.enp});if(window.rs)rs(1);if(window.pxb)pxb()}
+D.querySelectorAll('[data-ar]').forEach(function(e){if(!e.dataset.en)e.dataset.en=e.innerHTML;e.innerHTML=a?e.dataset.ar:e.dataset.en});$('lt').textContent=a?'EN':'عربي';D.querySelectorAll('[data-ara]').forEach(function(e){if(!e.dataset.enl)e.dataset.enl=e.getAttribute('aria-label');e.setAttribute('aria-label',a?e.dataset.ara:e.dataset.enl)});D.querySelectorAll('[data-arp]').forEach(function(e){if(!e.dataset.enp)e.dataset.enp=e.placeholder;e.placeholder=a?e.dataset.arp:e.dataset.enp});if(window.rs)rs(1);if(window.pxb)pxb()}
 var bz=0;
 $('lt').onclick=function(){if(bz)return;var a=!ar;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){L(a);return}
@@ -596,7 +604,7 @@ var o=$('ok');o.hidden=false;o.style.color='#ff6b5e';o.textContent=t;f[0].focus(
 if(!ENDPOINT)return say('soon');$('sub').disabled=true;
 fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:n,school:c,email:e,lang:ar?'ar':'en',company:$('hp').value})}).then(function(){say('ok');$('nm').value=$('sc').value=$('em').value=''}).catch(function(){say('err')}).then(function(){$('sub').disabled=false})}
 $('sub').onclick=sb;[$('nm'),$('sc'),$('em')].forEach(function(i){i.onkeydown=function(e){if(e.key==='Enter')sb()};i.oninput=function(){i.classList.remove('bad')}});
-function go(){var k=(location.hash||'#home').slice(1);if(!$('pg-'+k))k='home';
+function go(){var k=(location.hash||'#home').slice(1);if(!$('pg-'+k))k='home';if(k==='venue'&&/^https?:$/.test(location.protocol)&&!/claude/i.test(location.hostname))lm();
 D.querySelectorAll('.pg').forEach(function(e){e.classList.toggle('on',e.id==='pg-'+k)});
 D.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+k)});
 D.documentElement.style.scrollBehavior='auto';scrollTo(0,0);D.documentElement.style.scrollBehavior='';if(window.rs)rs();if(window.pxb)pxb()}
@@ -609,7 +617,7 @@ var D=document,c=D.getElementById('gl'),hero=c.parentNode,R;
 if(!window.THREE)return;
 try{R=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true})}catch(e){return}
 var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-R.setPixelRatio(Math.min(devicePixelRatio||1,2));
+R.setPixelRatio(Math.min(devicePixelRatio||1,innerWidth<860?1.5:2));
 function cv(n,draw){var v=D.createElement('canvas');v.width=v.height=n;draw(v.getContext('2d'));return new THREE.CanvasTexture(v)}
 function disc(x,cx,cy,r0,r1,stops){var f=x.createRadialGradient(cx,cy,r0,cx,cy,r1);stops.forEach(function(q){f.addColorStop(q[0],q[1])});x.fillStyle=f;x.beginPath();x.arc(128,128,128,0,6.2832);x.fill()}
 var matcap=cv(256,function(x){x.fillStyle='#5e0a05';x.fillRect(0,0,256,256);
@@ -645,19 +653,24 @@ var s0=.62,pxu=(bt-tp)/(4.23*s0);cam.fov=2*Math.atan(H/pxu/2/16)*57.2958;cam.pos
 else{c.style.height='';W=c.clientWidth;H=c.clientHeight;cam.fov=2*Math.atan(7.87/2/20.2)*57.2958;cam.position.z=20.2;root.position.set(2.8*k,0,0);root.scale.setScalar(1)}
 if(!soft||W!==lw0||H!==lh0){R.setSize(W,H,false);lw0=W;lh0=H}cam.aspect=W/H;cam.updateProjectionMatrix();R.render(S,cam)};
 var tx=0,ty=0,mx=0,my=0,vis=true,t0=performance.now(),sp=RM?.3:1,xt=-1,xd=1;window.fx=function(d){xt=performance.now();xd=d};
-hero.addEventListener('pointermove',function(e){tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
+hero.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
+var spin=0,vel=0,drag=null,lf=0;
+hero.addEventListener('pointerdown',function(e){if(e.target.closest('a,button,input'))return;drag=e.clientX;vel=0});
+addEventListener('pointermove',function(e){if(drag===null)return;var dx=e.clientX-drag;drag=e.clientX;vel=dx*.01;spin+=vel},{passive:true});
+['pointerup','pointercancel'].forEach(function(n){addEventListener(n,function(){drag=null})});
 new IntersectionObserver(function(e){vis=e[0].isIntersecting;hero.classList.toggle('off',!vis)}).observe(hero);
 var HO=!!hero.querySelector('.xb');hero.classList.add('gl');rs();if(HO){c.style.opacity='0';var xa=hero.querySelector('.xb'),dn=0,go3=function(){if(dn++)return;c.style.transition='opacity .6s';c.style.opacity='1';hero.classList.add('h3');t0=performance.now();if(!RM)fx(1)};
 var ra=xa.getAnimations?xa.getAnimations().filter(function(a){return a.playState==='running'||a.playState==='pending'}):[];
 if(ra.length)Promise.all(ra.map(function(a){return a.finished})).then(function(){setTimeout(go3,150)},go3);else go3();setTimeout(go3,5500)}if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){rs()});var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;rs()}});
 var fc=0,fs=0,MB=innerWidth<860,lr=0;
 (function f(now){requestAnimationFrame(f);if(!vis||D.hidden)return;
-if(MB&&now-lr<30)return;lr=now;
-if(fs>=0){fc++;if(!fs)fs=now;else if(now-fs>2500){if(fc<(MB?55:100)&&R.getPixelRatio()>1.25){R.setPixelRatio(1.25);rs()}fs=-1}}
+if(now-lr<15)return;var dt=Math.min(now-(lf||now),50);lf=lr=now; // about 60 frames a second, also on 120 Hz phones
+if(fs>=0){fc++;if(!fs)fs=now;else if(now-fs>2500){if(fc<90&&R.getPixelRatio()>1){R.setPixelRatio(1);rs()}fs=-1}}
 var t=(now-t0)*sp,k=(RM||HO)?1:1-Math.pow(1-Math.min((now-t0)/1600,1),4),z=Math.max(k,.001);
 mx+=(tx-mx)*.05;my+=(ty-my)*.05;var q=0,pu=0;if(xt>0){var u=(now-xt)/1300;if(u<1){q=(u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2)*6.2832*xd;pu=Math.sin(Math.PI*u)}else xt=-1}
 g.scale.setScalar(z*(1+.3*pu));orb.scale.setScalar(z*(1+.15*pu));face.color.setRGB(1+.6*pu,1+.3*pu,1+.25*pu);side.color.setRGB(.87+.5*pu,.87+.25*pu,.87+.2*pu);
-g.rotation.y=(1-k)*3+Math.sin(t*.00065)*.55+mx*1.1+q;g.rotation.x=my*.6+Math.sin(t*.0009)*.13;g.rotation.z=Math.sin(t*.0011)*.035;
+if(drag===null){vel*=Math.pow(.94,dt/16);spin+=vel*dt/16+(RM?0:dt*.00045)}
+g.rotation.y=(1-k)*3+spin+Math.sin(t*.00065)*.2+mx*.6+q;g.rotation.x=my*.6+Math.sin(t*.0009)*.13;g.rotation.z=Math.sin(t*.0011)*.035;
 ico.rotation.y=-t*.0003-q*.5;ico.rotation.x=t*.0002;orb.rotation.z=t*.0009+q*1.5;
 P.rotation.y=t*.00004+scrollY*.0003;P.rotation.x=scrollY*.0002;
 R.render(S,cam)})(performance.now());
