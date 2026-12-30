@@ -158,7 +158,7 @@ footer input.bad{border-color:var(--r)}
 @media(max-width:560px){.ti{grid-template-columns:84px 22px 1fr;column-gap:10px}.ti time{font-size:14px}.ti.spk .tc{padding:16px 18px}}
 @keyframes kbx{0%{clip-path:polygon(calc(50% + -0.02%) calc(50% + -0.02%),calc(50% + 0%) calc(50% + -0.01%),calc(50% + 0.02%) calc(50% + -0.02%),calc(50% + 0.01%) calc(50% + 0%),calc(50% + 0.02%) calc(50% + 0.02%),calc(50% + 0%) calc(50% + 0.01%),calc(50% + -0.02%) calc(50% + 0.02%),calc(50% + -0.01%) calc(50% + 0%));animation-timing-function:cubic-bezier(.25,0,.1,1)}34%{clip-path:polygon(calc(50% + -72%) calc(50% + -72%),calc(50% + 0%) calc(50% + -8%),calc(50% + 72%) calc(50% + -72%),calc(50% + 8%) calc(50% + 0%),calc(50% + 72%) calc(50% + 72%),calc(50% + 0%) calc(50% + 8%),calc(50% + -72%) calc(50% + 72%),calc(50% + -8%) calc(50% + 0%));animation-timing-function:linear}42%{clip-path:polygon(calc(50% + -72%) calc(50% + -72%),calc(50% + 0%) calc(50% + -8%),calc(50% + 72%) calc(50% + -72%),calc(50% + 8%) calc(50% + 0%),calc(50% + 72%) calc(50% + 72%),calc(50% + 0%) calc(50% + 8%),calc(50% + -72%) calc(50% + 72%),calc(50% + -8%) calc(50% + 0%));animation-timing-function:cubic-bezier(.6,0,.2,1)}100%{clip-path:polygon(calc(50% + -230%) calc(50% + -230%),calc(50% + 0%) calc(50% + -115%),calc(50% + 230%) calc(50% + -230%),calc(50% + 115%) calc(50% + 0%),calc(50% + 230%) calc(50% + 230%),calc(50% + 0%) calc(50% + 115%),calc(50% + -230%) calc(50% + 230%),calc(50% + -115%) calc(50% + 0%))}}
 .edge{display:none}
-html.intro{--ds:1.55s}
+html.intro{--ds:1.55s}html.intro.id{--ds:0s;--xd:.2s}
 html.intro:not(.id) #pg-home{position:relative}
 html.intro:not(.id) .edge{display:block;position:absolute;top:0;left:0;right:0;height:var(--hh,100svh);background:var(--r);pointer-events:none;clip-path:polygon(calc(50% + -0.02%) calc(50% + -0.02%),calc(50% + 0%) calc(50% + -0.01%),calc(50% + 0.02%) calc(50% + -0.02%),calc(50% + 0.01%) calc(50% + 0%),calc(50% + 0.02%) calc(50% + 0.02%),calc(50% + 0%) calc(50% + 0.01%),calc(50% + -0.02%) calc(50% + 0.02%),calc(50% + -0.01%) calc(50% + 0%))}
 html.intro:not(.id) .hero{clip-path:polygon(calc(50% + -0.02%) calc(50% + -0.02%),calc(50% + 0%) calc(50% + -0.01%),calc(50% + 0.02%) calc(50% + -0.02%),calc(50% + 0.01%) calc(50% + 0%),calc(50% + 0.02%) calc(50% + 0.02%),calc(50% + 0%) calc(50% + 0.01%),calc(50% + -0.02%) calc(50% + 0.02%),calc(50% + -0.01%) calc(50% + 0%))}
@@ -300,6 +300,19 @@ h2,.hero .tag{text-wrap:balance}
 .bd>#ics:hover,.bd>#ics:focus-visible{color:#fff}
 @media(hover:none){.bd>#ics:hover{color:#000}}
 .hero{touch-action:pan-y}
+.px{position:fixed;top:0;right:0;bottom:0;left:0;z-index:75;background:var(--r);pointer-events:none;visibility:hidden;clip-path:polygon(calc(50% + -0.02%) calc(50% + -0.02%),calc(50% + 0%) calc(50% + -0.01%),calc(50% + 0.02%) calc(50% + -0.02%),calc(50% + 0.01%) calc(50% + 0%),calc(50% + 0.02%) calc(50% + 0.02%),calc(50% + 0%) calc(50% + 0.01%),calc(50% + -0.02%) calc(50% + 0.02%),calc(50% + -0.01%) calc(50% + 0%))}
+.px.in{visibility:visible;animation:pxi .5s cubic-bezier(.7,0,.3,1) both}
+.px.out{visibility:visible;animation:pxi .5s cubic-bezier(.7,0,.3,1) reverse both}
+@keyframes pxi{from{clip-path:polygon(calc(50% + -0.02%) calc(50% + -0.02%),calc(50% + 0%) calc(50% + -0.01%),calc(50% + 0.02%) calc(50% + -0.02%),calc(50% + 0.01%) calc(50% + 0%),calc(50% + 0.02%) calc(50% + 0.02%),calc(50% + 0%) calc(50% + 0.01%),calc(50% + -0.02%) calc(50% + 0.02%),calc(50% + -0.01%) calc(50% + 0%))}to{clip-path:polygon(calc(50% + -230%) calc(50% + -230%),calc(50% + 0%) calc(50% + -115.0%),calc(50% + 230%) calc(50% + -230%),calc(50% + 115.0%) calc(50% + 0%),calc(50% + 230%) calc(50% + 230%),calc(50% + 0%) calc(50% + 115.0%),calc(50% + -230%) calc(50% + 230%),calc(50% + -115.0%) calc(50% + 0%))}}
+/* every page header comes in the same way the home page does */
+@media(prefers-reduced-motion:no-preference){
+.js .pg.on .hd .eb{animation:hin2 .7s .15s cubic-bezier(.2,.8,.2,1) both}
+.js .pg.on .hd h1{animation:hup .9s .25s cubic-bezier(.2,.8,.2,1) both}
+.js .pg.on .hd .lead{animation:hin2 .8s .45s cubic-bezier(.2,.8,.2,1) both}
+.js .pg.on .tl .ti.rv,.js .pg.on .dl.rv>div{transition-delay:calc(var(--d,0s) + .05s)}
+}
+@keyframes hup{from{opacity:0;transform:translateY(.4em);clip-path:inset(0 -20% 100% -20%)}to{opacity:1;transform:none;clip-path:inset(-20% -20% -20% -20%)}}
+@keyframes hin2{from{opacity:0;transform:translateY(18px)}}
 footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
 </style>
 <script>var h=document.documentElement,hs=location.hash;h.className='js'+((!hs||hs==='#home')&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)?' intro':'');setTimeout(function(){h.classList.add('ld')},2500);if(/debug/.test(location.search))addEventListener('error',function(e){var d=document.createElement('pre');d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;font:12px monospace;padding:6px;margin:0;max-height:40vh;overflow:auto';d.textContent=e.message+' @'+e.lineno;document.body.appendChild(d)})</script>
@@ -310,6 +323,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
 <div class="tw" id="tw" aria-hidden="true"></div>
 <div class="fe" id="fe" aria-hidden="true"></div>
 <div class="sk" id="sk" aria-hidden="true"></div>
+<div class="px" id="px" aria-hidden="true"></div>
 <header>
   <a class="logo" href="#home" aria-label="TEDxNIA Youth home" data-ara="الصفحة الرئيسية لـ TEDxNIA Youth">TED<b>x</b><span>NIA Youth</span></a>
   <nav id="nv">
@@ -559,7 +573,7 @@ $('ics').onclick=function(e){e.preventDefault();co(true)};
 $('ics2').onclick=function(e){e.preventDefault();co(true)};
 $('cx').onclick=function(){co(false)};
 var mb=$('mapbox');function lm(){if(mb.classList.contains('mf'))return;mb.classList.add('mf');mb.innerHTML='<iframe title="Map showing Newton International Academy, Lusail" src="https://www.google.com/maps?q=Newton%20International%20Academy%20-%20Lusail&ll=25.389434,51.523871&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'}
-$('mapbtn').onclick=lm;cl.onclick=function(e){if(e.target===cl)co(false)};
+$('mapbtn').onclick=lm;if(/claude/i.test(location.hostname))$('mapbtn').style.display='none';cl.onclick=function(e){if(e.target===cl)co(false)};
 $('ap').onclick=function(e){e.preventDefault();var f=function(){location.href=URL.createObjectURL(new Blob([ICS],{type:'text/calendar;charset=utf-8'}))};fetch('TEDxNIAYouth-2027.ics',{method:'HEAD'}).then(function(r){r.ok?location.href='TEDxNIAYouth-2027.ics':f()}).catch(f)};
 function tk(){var d=Math.max(0,T-new Date()),v=[d/864e5,d/36e5%24,d/6e4%60,d/1e3%60];['d','h','m','s'].forEach(function(k,j){$(k).textContent=String(Math.floor(v[j])).padStart(2,'0')})}
 tk();setInterval(tk,1e3);
@@ -604,11 +618,14 @@ var o=$('ok');o.hidden=false;o.style.color='#ff6b5e';o.textContent=t;f[0].focus(
 if(!ENDPOINT)return say('soon');$('sub').disabled=true;
 fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:n,school:c,email:e,lang:ar?'ar':'en',company:$('hp').value})}).then(function(){say('ok');$('nm').value=$('sc').value=$('em').value=''}).catch(function(){say('err')}).then(function(){$('sub').disabled=false})}
 $('sub').onclick=sb;[$('nm'),$('sc'),$('em')].forEach(function(i){i.onkeydown=function(e){if(e.key==='Enter')sb()};i.oninput=function(){i.classList.remove('bad')}});
-function go(){var k=(location.hash||'#home').slice(1);if(!$('pg-'+k))k='home';if(k==='venue'&&/^https?:$/.test(location.protocol)&&!/claude/i.test(location.hostname))lm();
+var cur='',pb=0,RMq=matchMedia('(prefers-reduced-motion:reduce)');
+function go(){var k=(location.hash||'#home').slice(1);if(!$('pg-'+k))k='home';var back=k==='home'&&cur&&cur!=='home';cur=k;if(back&&window.fx&&!RMq.matches)fx(1);if(k==='venue'&&/^https?:$/.test(location.protocol)&&!/claude/i.test(location.hostname))lm();
 D.querySelectorAll('.pg').forEach(function(e){e.classList.toggle('on',e.id==='pg-'+k)});
 D.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+k)});
 D.documentElement.style.scrollBehavior='auto';scrollTo(0,0);D.documentElement.style.scrollBehavior='';if(window.rs)rs();if(window.pxb)pxb()}
-addEventListener('hashchange',go);go();
+function nav(){if(RMq.matches){go();return}if(pb)return;pb=1;var px=$('px');px.className='px in';
+setTimeout(function(){go();px.className='px out';setTimeout(function(){px.className='px';pb=0;var k=(location.hash||'#home').slice(1);if(($('pg-'+k)?k:'home')!==cur)nav()},520)},500)}
+addEventListener('hashchange',nav);go();
 })();
 </script>
 <script>
@@ -665,7 +682,7 @@ if(ra.length)Promise.all(ra.map(function(a){return a.finished})).then(function()
 var fc=0,fs=0,MB=innerWidth<860,lr=0;
 (function f(now){requestAnimationFrame(f);if(!vis||D.hidden)return;
 if(now-lr<15)return;var dt=Math.min(now-(lf||now),50);lf=lr=now; // about 60 frames a second, also on 120 Hz phones
-if(fs>=0){fc++;if(!fs)fs=now;else if(now-fs>2500){if(fc<90&&R.getPixelRatio()>1){R.setPixelRatio(1);rs()}fs=-1}}
+if(fs>=0&&now-t0>1500){fc++;if(!fs)fs=now;else if(now-fs>2000){if(fc<50&&R.getPixelRatio()>1.25){R.setPixelRatio(1.25);rs()}fs=-1}}
 var t=(now-t0)*sp,k=(RM||HO)?1:1-Math.pow(1-Math.min((now-t0)/1600,1),4),z=Math.max(k,.001);
 mx+=(tx-mx)*.05;my+=(ty-my)*.05;var q=0,pu=0;if(xt>0){var u=(now-xt)/1300;if(u<1){q=(u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2)*6.2832*xd;pu=Math.sin(Math.PI*u)}else xt=-1}
 g.scale.setScalar(z*(1+.3*pu));orb.scale.setScalar(z*(1+.15*pu));face.color.setRGB(1+.6*pu,1+.3*pu,1+.25*pu);side.color.setRGB(.87+.5*pu,.87+.25*pu,.87+.2*pu);
