@@ -556,7 +556,7 @@ if(pt){var tp=D.querySelector('header').offsetHeight+10,ey=D.querySelector('.her
 else{u=hh/7.87;cx=hw/2+2.8*k*u;cy=hh/2;L=8.8*u}
 b.style.setProperty('--xl',cx+'px');b.style.setProperty('--xt',cy+'px');b.style.setProperty('--xs',L+'px')};
 pxb();addEventListener('resize',pxb);
-(D.fonts&&D.fonts.ready?Promise.race([D.fonts.ready,new Promise(function(r){setTimeout(r,1200)})]):Promise.resolve()).then(function(){requestAnimationFrame(function(){D.documentElement.classList.add('ld')})});
+(D.fonts&&D.fonts.ready?Promise.race([D.fonts.ready,new Promise(function(r){setTimeout(r,1200)})]):Promise.resolve()).then(function(){pxb();requestAnimationFrame(function(){D.documentElement.classList.add('ld')})});
 var ENDPOINT='https://script.google.com/macros/s/AKfycbwA_4Uye5tBv6c1tqa0rJ2eB78d2xC6haX7I26PxFhpnUj99BbnoFWR2GgcX4ZOG63s/exec'; // Google Apps Script web app that saves sign-ups
 var SP=[ // add speakers: {n:'Name',r:'Role',t:'Talk title (optional)',p:'photo.jpg',b:['Paragraph','Paragraph']}
 {n:'Jonathan',r:'Athlete + Student',a:{n:'جوناثان',r:'رياضي وطالب',b:['جوناثان طالب في السنة الثالثة عشرة يبلغ من العمر 17 عامًا، شغوف بألعاب القوى واللياقة البدنية والنمو الشخصي. في السادسة عشرة فاز بسباق تتابع 4 × 100 متر في الدوري الماسي، وهو إنجاز لافت جاء ثمرةً لرحلة غير متوقعة في اكتشاف الذات. يحب أن يتحدى نفسه ويستكشف فرصًا جديدة ويتساءل عن التعريفات التقليدية للنجاح. ومن خلال حديثه في TEDxNIA Youth، يأمل أن يشجع الآخرين على النظر أبعد من توقعات المجتمع، بل وأبعد من توقعاتهم لأنفسهم، وأن يتقبلوا المجهول ويبقوا منفتحين على ما قد يكتشفونه في الطريق.']},p:'speaker-jonathan.jpg',b:['Jonathan is a 17-year-old Year 13 student with a passion for athletics, fitness and personal growth. At sixteen, he won a Diamond League 4 × 100-metre relay race, a remarkable achievement that emerged from an unexpected journey of self-discovery. He enjoys challenging himself, exploring new opportunities and questioning conventional definitions of success. Through his TEDxNIA Youth talk, he hopes to encourage others to look beyond societal expectations and even their own expectations of themselves, to embrace uncertainty and remain open to what they might discover along the way.']},
@@ -676,9 +676,10 @@ hero.addEventListener('pointerdown',function(e){if(e.target.closest('a,button,in
 addEventListener('pointermove',function(e){if(drag===null)return;var dx=e.clientX-drag;drag=e.clientX;vel=dx*.01;spin+=vel},{passive:true});
 ['pointerup','pointercancel'].forEach(function(n){addEventListener(n,function(){drag=null})});
 new IntersectionObserver(function(e){vis=e[0].isIntersecting;hero.classList.toggle('off',!vis)}).observe(hero);
-var HO=!!hero.querySelector('.xb');hero.classList.add('gl');rs();if(HO){c.style.opacity='0';var xa=hero.querySelector('.xb'),dn=0,go3=function(){if(dn++)return;c.style.transition='opacity .6s';c.style.opacity='1';hero.classList.add('h3');t0=performance.now();if(!RM)fx(1)};
-var ra=xa.getAnimations?xa.getAnimations().filter(function(a){return a.playState==='running'||a.playState==='pending'}):[];
-if(ra.length)Promise.all(ra.map(function(a){return a.finished})).then(function(){setTimeout(go3,150)},go3);else go3();setTimeout(go3,5500)}if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){rs()});var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;rs()}});
+var HO=!!hero.querySelector('.xb');hero.classList.add('gl');rs();if(HO){c.style.opacity='0';var xa=hero.querySelector('.xb'),dn=0,go3=function(){if(dn++)return;c.style.transition='opacity .6s';c.style.opacity='1';hero.classList.add('h3');t0=performance.now();spin=0;vel=0;if(!RM)fx(1)};
+(function wt(){if(!D.documentElement.classList.contains('ld'))return setTimeout(wt,100); // its animations only exist once the intro has started
+var ra=xa.getAnimations?xa.getAnimations({subtree:true}).filter(function(a){return a.playState==='running'||a.playState==='pending'}):[];
+if(ra.length)Promise.all(ra.map(function(a){return a.finished})).then(function(){setTimeout(go3,150)},go3);else go3()})();setTimeout(go3,5500)}if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){rs()});var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;rs()}});
 var fc=0,fs=0,MB=innerWidth<860,lr=0;
 (function f(now){requestAnimationFrame(f);if(!vis||D.hidden)return;
 if(now-lr<15)return;var dt=Math.min(now-(lf||now),50);lf=lr=now; // about 60 frames a second, also on 120 Hz phones
