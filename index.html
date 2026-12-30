@@ -277,9 +277,22 @@ h2,.hero .tag{text-wrap:balance}
 #join br{display:none}
 #join input{max-width:none;margin:0}
 #join #sub{width:100%}
-.sp.has{justify-content:flex-start;padding-top:200px}.sp.has::before{display:none}
-.sp .ph{position:absolute;top:26px;inset-inline-start:30px;width:150px;height:150px;border-radius:50%;object-fit:cover;border:2px solid var(--r);z-index:1}
+.sp.has{justify-content:flex-start;padding:0;min-height:0;background:#0c0c0c!important;border-color:#2a2a2a!important}.sp.has::before,.sp.has::after{display:none}
+.sp .ph{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;position:relative;z-index:1}
+.sp .bx{position:relative;z-index:1;padding:22px 26px 18px;margin-top:-64px;background:linear-gradient(to bottom,transparent,#0c0c0c 64px)}
+.sp .bx h3{font-size:30px;padding-top:30px}
 .sp .tt{color:#fff;font-weight:800}
+.sp .bio{max-height:7.4em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent);transition:max-height .5s}
+.sp.open .bio{max-height:80em;-webkit-mask-image:none;mask-image:none}
+.mr{background:none;border:0;padding:8px 0;min-height:44px;color:var(--r);font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.mr .m2,.sp.open .mr .m1{display:none}.sp.open .mr .m2{display:inline}
+/* moving band of the theme */
+.mq{overflow:hidden;background:#000;border-block:1px solid #222;padding:26px 0;white-space:nowrap;direction:ltr}
+.mq>div{display:inline-flex;align-items:center;animation:mq 45s linear infinite}
+.mq span{font-weight:900;font-size:clamp(30px,5.5vw,64px);letter-spacing:-.03em;line-height:1.1;color:transparent;-webkit-text-stroke:1.5px #fff;padding-inline:.35em}
+.mq b{color:var(--r);font-size:clamp(30px,5.5vw,64px);font-weight:900;line-height:1}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mq>div{animation:none}}
 footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
 </style>
 <script>var h=document.documentElement,hs=location.hash;h.className='js'+((!hs||hs==='#home')&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)?' intro':'');setTimeout(function(){h.classList.add('ld')},2500);if(/debug/.test(location.search))addEventListener('error',function(e){var d=document.createElement('pre');d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;font:12px monospace;padding:6px;margin:0;max-height:40vh;overflow:auto';d.textContent=e.message+' @'+e.lineno;document.body.appendChild(d)})</script>
@@ -361,10 +374,12 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
     </div>
   </section>
 
+  <div class="mq" aria-hidden="true"><div><span data-ar="أفكار تستحق الانتشار">Ideas worth spreading</span><b>×</b><span data-ar="الهبوط بين النجوم">Land among the stars</span><b>×</b><span data-ar="27 مارس 2027">27 March 2027</span><b>×</b><span data-ar="أفكار تستحق الانتشار">Ideas worth spreading</span><b>×</b><span data-ar="الهبوط بين النجوم">Land among the stars</span><b>×</b><span data-ar="27 مارس 2027">27 March 2027</span><b>×</b><span data-ar="أفكار تستحق الانتشار">Ideas worth spreading</span><b>×</b><span data-ar="الهبوط بين النجوم">Land among the stars</span><b>×</b><span data-ar="27 مارس 2027">27 March 2027</span><b>×</b><span data-ar="أفكار تستحق الانتشار">Ideas worth spreading</span><b>×</b><span data-ar="الهبوط بين النجوم">Land among the stars</span><b>×</b><span data-ar="27 مارس 2027">27 March 2027</span><b>×</b></div></div>
+
   <section class="k">
     <div class="w">
       <h2 class="rv" data-ar="المتحدثون">Our <em>speakers</em></h2>
-      <p class="lead m rv" data-ar="سنعلن عن المتحدثين المباشرين هنا فور تأكيدهم.">Our live speakers will appear here as soon as they are confirmed.</p>
+      <p class="lead m rv" data-ar="تعرّف على أول المتحدثين. سنعلن عن المزيد قريبًا.">Meet our first speakers. More will be announced soon.</p>
       <div class="g" id="s1"></div>
       <div class="row"><a class="b" href="#speakers" data-ar="كل المتحدثين">All speakers</a></div>
     </div>
@@ -492,6 +507,10 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
       <p id="ok" role="status" hidden></p>
     </div>
     <div>
+      <h3 data-ar="استكشف">Explore</h3>
+      <ul><li><a href="#about" data-ar="عن الحدث">About</a></li><li><a href="#speakers" data-ar="المتحدثون">Speakers</a></li><li><a href="#schedule" data-ar="الجدول">Schedule</a></li><li><a href="#venue" data-ar="المكان">Venue</a></li></ul>
+    </div>
+    <div>
       <h3>TEDx</h3>
       <ul><li><a href="https://www.ted.com/tedx" target="_blank" rel="noopener" data-ar="برنامج TEDx ↗">TEDx program ↗</a></li><li><a href="https://www.ted.com" target="_blank" rel="noopener">TED.com ↗</a></li></ul>
     </div>
@@ -522,9 +541,10 @@ var SP=[ // add speakers: {n:'Name',r:'Role',t:'Talk title (optional)',p:'photo.
 {n:'Jonathan',r:'Athlete + Student',p:'speaker-jonathan.jpg',b:['Jonathan is a 17-year-old Year 13 student with a passion for athletics, fitness and personal growth. At sixteen, he won a Diamond League 4 × 100-metre relay race, a remarkable achievement that emerged from an unexpected journey of self-discovery. He enjoys challenging himself, exploring new opportunities and questioning conventional definitions of success. Through his TEDxNIA Youth talk, he hopes to encourage others to look beyond societal expectations and even their own expectations of themselves, to embrace uncertainty and remain open to what they might discover along the way.']},
 {n:'Lameen',r:'Student and Leader',p:'speaker-lameen.jpg',b:['Lameen is a student with a message for personal growth and exploring new perspectives. With interests ranging from debating and public speaking to calisthenics and creative bodyweight movement, he is still discovering new ways to grow. Through these experiences, he has developed an appreciation for consistency, self-improvement and the value of pursuing progress on his own terms.','As a speaker, Lameen hopes to inspire others to pursue their ambitions without losing sight of what makes the journey meaningful. He believes that while achieving our goals is important, the experiences, challenges and lessons along the way are just as valuable in shaping who we become. Ultimately, he hopes to encourage audiences not only to set meaningful goals, but to find fulfilment in the journey towards achieving them.']}];
 function sc(i){var s=SP[i],a=function(t){return s?'':' data-ar="'+t+'"'};
-if(s)return '<article class="c sp has rv" style="--d:'+i*.08+'s"><img class="ph" src="'+s.p+'" alt="'+s.n+'" width="150" height="150" loading="lazy"><h3>'+s.n+'</h3><p class="ro">'+s.r+'</p>'+(s.t?'<p class="tt">'+s.t+'</p>':'')+s.b.map(function(x){return '<p>'+x+'</p>'}).join('')+'</article>';
+if(s)return '<article class="c sp has rv" style="--d:'+i*.08+'s"><img class="ph" src="'+s.p+'" alt="'+s.n+'" width="480" height="480" loading="lazy"><div class="bx"><h3>'+s.n+'</h3><p class="ro">'+s.r+'</p>'+(s.t?'<p class="tt">'+s.t+'</p>':'')+'<div class="bio">'+s.b.map(function(x){return '<p>'+x+'</p>'}).join('')+'</div><button class="mr" type="button" aria-expanded="false"><span class="m1" data-ar="اقرأ المزيد">Read more</span><span class="m2" data-ar="عرض أقل">Show less</span></button></div></article>';
 return '<article class="c sp rv" style="--d:'+i*.08+'s"><h3'+a('متحدث يُعلن قريبًا')+'>Speaker to be announced</h3><p class="ro"'+a('الدور')+'>Role</p><p'+a('عنوان الحديث وسيرة المتحدث قريبًا')+'>Talk title and bio coming soon.</p></article>'}
 $('s1').innerHTML=[0,1,2,3].map(sc).join('');$('s2').innerHTML=[0,1,2,3,4,5].map(sc).join('');
+D.querySelectorAll('.mr').forEach(function(b){b.onclick=function(){var c=b.closest('.sp'),o=c.classList.toggle('open');b.setAttribute('aria-expanded',o)}});
 var ICS='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//TEDxNIAYouth//2027//EN\r\nBEGIN:VEVENT\r\nUID:tedxniayouth-2027@tedxniayouth\r\nDTSTAMP:20261111T000000Z\r\nDTSTART:20270327T113000Z\r\nDTEND:20270327T150000Z\r\nSUMMARY:TEDxNIA Youth 2027\r\nLOCATION:Newton International Academy Lusail\\, Lusail\\, Qatar\r\nDESCRIPTION:Registration opens at 2:30 pm. The programme ends at 6:00 pm.\r\nEND:VEVENT\r\nEND:VCALENDAR',cl=$('cal');
 function co(o){cl.hidden=!o;D.body.classList.toggle('lock',o)}
 $('ics').onclick=function(e){e.preventDefault();co(true)};
