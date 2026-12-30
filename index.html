@@ -179,10 +179,11 @@ html.ld .xb .rg{animation:xd 1.3s cubic-bezier(.5,0,.2,1) var(--xd,.2s) backward
 html.ld .xb .ico{animation:xo 1.1s ease-out calc(var(--xd,.2s) + .2s) backwards}
 html.ld .xb .dot{animation:xo .6s ease-out calc(var(--xd,.2s) + 1.3s) backwards}
 @keyframes xo{from{opacity:0}}
-html.ld .xb .ba{animation:xa .95s cubic-bezier(.55,0,.2,1) calc(var(--xd,.2s) + .15s) backwards}
-html.ld .xb .bb{animation:xbk .95s cubic-bezier(.55,0,.2,1) calc(var(--xd,.2s) + .3s) backwards}
-@keyframes xa{from{transform:translate(-4.6px,-6.45px)}}
-@keyframes xbk{from{transform:translate(4.6px,-6.45px)}}
+html.ld .xb .ba{animation:xa .95s cubic-bezier(.2,.8,.2,1) calc(var(--xd,.2s) + .15s) backwards}
+html.ld .xb .bb{animation:xbk .95s cubic-bezier(.2,.8,.2,1) calc(var(--xd,.2s) + .3s) backwards}
+/* the arms grow out of the centre with a twist; SVG turns and scales them around its own centre point */
+@keyframes xa{from{transform:rotate(-90deg) scale(.1);opacity:0}}
+@keyframes xbk{from{transform:rotate(90deg) scale(.1);opacity:0}}
 html.ld .xb .ed,html.ld .xb .sd{animation:xo .5s ease-out calc(var(--xd,.2s) + 1.2s) backwards}
 .xb .pf{transform-box:fill-box;transform-origin:50% 50%;opacity:0}
 html.ld .xb .pf{animation:xp .9s cubic-bezier(.2,.7,.3,1) calc(var(--xd,.2s) + 1.15s) both}
